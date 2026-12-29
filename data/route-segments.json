@@ -1,0 +1,563 @@
+[
+  {
+    "id": "seg-01",
+    "from": "n-gate",
+    "to": "n-admin",
+    "pathName": {
+      "en": "Main Entrance Avenue",
+      "si": "ප්‍රධාන පිවිසුම් මාවත",
+      "ta": "முதன்மை நுழைவு வீதி"
+    },
+    "distance": 167,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-02",
+    "from": "n-gate",
+    "to": "n-gate-west",
+    "pathName": {
+      "en": "West Perimeter Walk",
+      "si": "බටහිර වටපිට මාවත",
+      "ta": "மேற்கு சுற்று நடைபாதை"
+    },
+    "distance": 119,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-03",
+    "from": "n-gate-west",
+    "to": "n-medical",
+    "pathName": {
+      "en": "Medical Centre Access Road",
+      "si": "වෛද්‍ය මධ්‍යස්ථාන පිවිසුම් මාවත",
+      "ta": "மருத்துவ மைய அணுகல் பாதை"
+    },
+    "distance": 94,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-04",
+    "from": "n-gate",
+    "to": "n-bank",
+    "pathName": {
+      "en": "Banking Pavilion Walk",
+      "si": "බැංකු මධ්‍යස්ථාන මාවත",
+      "ta": "வங்கி மைய நடைபாதை"
+    },
+    "distance": 119,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-05",
+    "from": "n-bank",
+    "to": "n-admin",
+    "pathName": {
+      "en": "East Lawn Connector",
+      "si": "නැගෙනහිර උද්‍යාන සම්බන්ධකය",
+      "ta": "கிழக்கு புல்வெளி இணைப்பு"
+    },
+    "distance": 140,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-06",
+    "from": "n-bank",
+    "to": "n-hostel-girls",
+    "pathName": {
+      "en": "East Hostel Lane",
+      "si": "නැගෙනහිර නේවාසිකාගාර මාවත",
+      "ta": "கிழக்கு விடுதி சாலை"
+    },
+    "distance": 235,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": false,
+    "hasLift": false,
+    "accessibilityVerified": false,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-07",
+    "from": "n-medical",
+    "to": "n-canteen-main",
+    "pathName": {
+      "en": "Student Centre Path",
+      "si": "ශිෂ්‍ය මධ්‍යස්ථාන මාවත",
+      "ta": "மாணவர் மைய பாதை"
+    },
+    "distance": 90,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-08",
+    "from": "n-admin",
+    "to": "n-canteen-main",
+    "pathName": {
+      "en": "Admin–Canteen Walkway",
+      "si": "පරිපාලන–ආපනශාලා මාවත",
+      "ta": "நிர்வாகம்–உணவகம் பாதை"
+    },
+    "distance": 134,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-09",
+    "from": "n-admin",
+    "to": "n-auditorium",
+    "pathName": {
+      "en": "Auditorium Promenade",
+      "si": "ශ්‍රවණාගාර මාවත",
+      "ta": "கலையரங்க நடைபாதை"
+    },
+    "distance": 99,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-10",
+    "from": "n-admin",
+    "to": "n-library",
+    "pathName": {
+      "en": "Central Academic Walk",
+      "si": "මධ්‍යම අධ්‍යයන මාවත",
+      "ta": "மைய கல்வி நடைபாதை"
+    },
+    "distance": 103,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-11",
+    "from": "n-auditorium",
+    "to": "n-fssh",
+    "pathName": {
+      "en": "Humanities Courtyard Walk",
+      "si": "මානවශාස්ත්‍ර මිදුල් මාවත",
+      "ta": "மானுடவியல் முற்றப் பாதை"
+    },
+    "distance": 100,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-12",
+    "from": "n-auditorium",
+    "to": "n-library",
+    "pathName": {
+      "en": "Library East Terrace",
+      "si": "පුස්තකාල නැගෙනහිර මාවත",
+      "ta": "நூலக கிழக்கு நடைபாதை"
+    },
+    "distance": 86,
+    "surface": "interlock",
+    "hasStairs": true,
+    "hasRamp": false,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-13",
+    "from": "n-fssh",
+    "to": "n-hostel-girls",
+    "pathName": {
+      "en": "FSSH–Hostel Shortcut",
+      "si": "FSSH–නේවාසිකාගාර කෙටි මාවත",
+      "ta": "FSSH–விடுதி குறுக்கு வழி"
+    },
+    "distance": 168,
+    "surface": "gravel",
+    "hasStairs": true,
+    "hasRamp": false,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-14",
+    "from": "n-fssh",
+    "to": "n-fms",
+    "pathName": {
+      "en": "Management Avenue",
+      "si": "කළමනාකරණ මාවත",
+      "ta": "முகாமைத்துவ வீதி"
+    },
+    "distance": 120,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-15",
+    "from": "n-canteen-main",
+    "to": "n-cits",
+    "pathName": {
+      "en": "West Academic Walk",
+      "si": "බටහිර අධ්‍යයන මාවත",
+      "ta": "மேற்கு கல்வி நடைபாதை"
+    },
+    "distance": 139,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-16",
+    "from": "n-library",
+    "to": "n-cits",
+    "pathName": {
+      "en": "Library–CITS Walkway",
+      "si": "පුස්තකාල–CITS මාවත",
+      "ta": "நூலகம்–CITS நடைபாதை"
+    },
+    "distance": 99,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-17",
+    "from": "n-cits",
+    "to": "n-quad-steps",
+    "pathName": {
+      "en": "Science Quad Steps (Stairs)",
+      "si": "විද්‍යා මිදුල් පඩිපෙළ",
+      "ta": "அறிவியல் முற்றப் படிக்கட்டுகள்"
+    },
+    "distance": 50,
+    "surface": "steps",
+    "hasStairs": true,
+    "hasRamp": false,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-18",
+    "from": "n-quad-steps",
+    "to": "n-fas-lh",
+    "pathName": {
+      "en": "Science Quad Upper Steps",
+      "si": "විද්‍යා මිදුල් ඉහළ පඩිපෙළ",
+      "ta": "அறிவியல் முற்ற மேல் படிக்கட்டுகள்"
+    },
+    "distance": 79,
+    "surface": "steps",
+    "hasStairs": true,
+    "hasRamp": false,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-19",
+    "from": "n-quad-steps",
+    "to": "n-fas",
+    "pathName": {
+      "en": "FAS East Terrace",
+      "si": "FAS නැගෙනහිර මාවත",
+      "ta": "FAS கிழக்கு நடைபாதை"
+    },
+    "distance": 70,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-20",
+    "from": "n-cits",
+    "to": "n-fas",
+    "pathName": {
+      "en": "Applied Sciences Ramp Walk",
+      "si": "ව්‍යවහාරික විද්‍යා බෑවුම් මාවත",
+      "ta": "பயன்பாட்டு அறிவியல் சாய்வுதள பாதை"
+    },
+    "distance": 111,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-21",
+    "from": "n-fas",
+    "to": "n-fas-lh",
+    "pathName": {
+      "en": "FAS Ramped Corridor",
+      "si": "FAS බෑවුම් කොරිඩෝව",
+      "ta": "FAS சாய்வுதள நடைக்கூடம்"
+    },
+    "distance": 78,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-22",
+    "from": "n-fas",
+    "to": "n-fas-canteen",
+    "pathName": {
+      "en": "FAS Canteen Lane",
+      "si": "FAS ආපනශාලා මාවත",
+      "ta": "FAS உணவக சாலை"
+    },
+    "distance": 102,
+    "surface": "gravel",
+    "hasStairs": false,
+    "hasRamp": false,
+    "hasLift": false,
+    "accessibilityVerified": false,
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "seg-23",
+    "from": "n-canteen-main",
+    "to": "n-fas-canteen",
+    "pathName": {
+      "en": "West Shade Path",
+      "si": "බටහිර සෙවණ මාවත",
+      "ta": "மேற்கு நிழல் பாதை"
+    },
+    "distance": 206,
+    "surface": "gravel",
+    "hasStairs": false,
+    "hasRamp": false,
+    "hasLift": false,
+    "accessibilityVerified": false,
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "seg-24",
+    "from": "n-library",
+    "to": "n-north-hub",
+    "pathName": {
+      "en": "Central Academic Avenue (North)",
+      "si": "උතුරු මධ්‍යම අධ්‍යයන මාවත",
+      "ta": "வடக்கு மைய கல்வி வீதி"
+    },
+    "distance": 160,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-25",
+    "from": "n-library",
+    "to": "n-fms",
+    "pathName": {
+      "en": "Library–Management Path",
+      "si": "පුස්තකාල–කළමනාකරණ මාවත",
+      "ta": "நூலகம்–முகாமைத்துவ பாதை"
+    },
+    "distance": 214,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-26",
+    "from": "n-fms",
+    "to": "n-fms-lh",
+    "pathName": {
+      "en": "East Academic Path",
+      "si": "නැගෙනහිර අධ්‍යයන මාවත",
+      "ta": "கிழக்கு கல்வி பாதை"
+    },
+    "distance": 95,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": false,
+    "hasLift": false,
+    "accessibilityVerified": false,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-27",
+    "from": "n-north-hub",
+    "to": "n-fms-lh",
+    "pathName": {
+      "en": "North-East Campus Loop",
+      "si": "ඊසානදිග පරිශ්‍ර මාවත",
+      "ta": "வடகிழக்கு வளாக சுற்றுப்பாதை"
+    },
+    "distance": 210,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-28",
+    "from": "n-north-hub",
+    "to": "n-fot",
+    "pathName": {
+      "en": "Technology Plaza Walk",
+      "si": "තාක්ෂණ පීඨ මාවත",
+      "ta": "தொழில்நுட்ப வளாக நடைபாதை"
+    },
+    "distance": 90,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-29",
+    "from": "n-north-hub",
+    "to": "n-fas-lh",
+    "pathName": {
+      "en": "North Science Connector",
+      "si": "උතුරු විද්‍යා සම්බන්ධක මාවත",
+      "ta": "வடக்கு அறிவியல் இணைப்பு பாதை"
+    },
+    "distance": 154,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-30",
+    "from": "n-fas-lh",
+    "to": "n-sports",
+    "pathName": {
+      "en": "Sports Ground Link",
+      "si": "ක්‍රීඩා පිටි පිවිසුම් මාවත",
+      "ta": "விளையாட்டு மைதான இணைப்பு"
+    },
+    "distance": 75,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-31",
+    "from": "n-fot",
+    "to": "n-sports",
+    "pathName": {
+      "en": "North Campus Loop",
+      "si": "උතුරු පරිශ්‍ර මාවත",
+      "ta": "வடக்கு வளாக சுற்றுப்பாதை"
+    },
+    "distance": 133,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": true,
+    "hasLift": false,
+    "accessibilityVerified": true,
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "seg-32",
+    "from": "n-sports",
+    "to": "n-hostel-boys",
+    "pathName": {
+      "en": "Dutugamunu Hostel Walk",
+      "si": "දුටුගැමුණු නේවාසිකාගාර මාවත",
+      "ta": "துட்டகைமுனு விடுதி பாதை"
+    },
+    "distance": 168,
+    "surface": "paved",
+    "hasStairs": false,
+    "hasRamp": false,
+    "hasLift": false,
+    "accessibilityVerified": false,
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "seg-33",
+    "from": "n-fas-canteen",
+    "to": "n-hostel-boys",
+    "pathName": {
+      "en": "West Hostel Shortcut",
+      "si": "බටහිර නේවාසිකාගාර කෙටි මාවත",
+      "ta": "மேற்கு விடுதி குறுக்கு வழி"
+    },
+    "distance": 180,
+    "surface": "gravel",
+    "hasStairs": false,
+    "hasRamp": false,
+    "hasLift": false,
+    "accessibilityVerified": false,
+    "verificationStatus": "pending"
+  }
+]

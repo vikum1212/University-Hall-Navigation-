@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Senate & Administration">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#4A1820"/>
+      <stop offset="100%" stop-color="#9E3B42"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D5A3C"/>
+      <stop offset="100%" stop-color="#1B3A26"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg)"/>
+  <circle cx="535" cy="78" r="52" fill="#F3C653" opacity="0.2"/>
+  <circle cx="535" cy="78" r="28" fill="#F3C653" opacity="0.32"/>
+  <!-- Mihintale Distant Hills -->
+  <path d="M0 290 Q150 220 310 265 Q480 205 640 260 L640 420 L0 420 Z" fill="rgba(15,23,42,0.22)"/>
+  <!-- Campus Lawn -->
+  <rect x="0" y="296" width="640" height="124" fill="url(#ground)"/>
+  <!-- Campus Trees -->
+  <circle cx="88" cy="248" r="44" fill="#1F5132" opacity="0.85"/>
+  <circle cx="556" cy="242" r="48" fill="#1F5132" opacity="0.85"/>
+  <rect x="83" y="278" width="10" height="28" fill="#5C3D2E"/>
+  <rect x="551" y="274" width="10" height="32" fill="#5C3D2E"/>
+  <!-- Building -->
+  
+    <rect x="140" y="150" width="360" height="155" rx="6" fill="#FBF7EE"/>
+    <polygon points="122,154 320,90 518,154" fill="#5B1016"/>
+    <rect x="135" y="150" width="370" height="10" fill="#F3C653"/>
+    <rect x="168" y="176" width="32" height="52" rx="16" fill="#5B1016" opacity="0.22"/><rect x="236" y="176" width="32" height="52" rx="16" fill="#5B1016" opacity="0.22"/><rect x="304" y="176" width="32" height="52" rx="16" fill="#5B1016" opacity="0.22"/><rect x="372" y="176" width="32" height="52" rx="16" fill="#5B1016" opacity="0.22"/><rect x="440" y="176" width="32" height="52" rx="16" fill="#5B1016" opacity="0.22"/>
+    <rect x="285" y="236" width="70" height="69" rx="4" fill="#5B1016"/>
+    <rect x="140" y="294" width="360" height="12" fill="#D6C7B2"/>
+  
+  <!-- Bottom Caption Ribbon -->
+  <rect x="0" y="338" width="640" height="82" fill="rgba(15,23,42,0.72)"/>
+  <rect x="28" y="354" width="4" height="48" rx="2" fill="#F3C653"/>
+  <text x="44" y="376" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Senate & Administration</text>
+  <text x="44" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="rgba(255,255,255,0.82)">Building A-01 • Central Lawn • Rajarata University of Sri Lanka</text>
+</svg>

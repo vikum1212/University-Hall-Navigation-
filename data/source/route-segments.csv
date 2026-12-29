@@ -1,0 +1,34 @@
+id,from,to,pathName_en,pathName_si,pathName_ta,distance,surface,hasStairs,hasRamp,hasLift,accessibilityVerified,verificationStatus
+seg-01,n-gate,n-admin,Main Entrance Avenue,ප්‍රධාන පිවිසුම් මාවත,முதன்மை நுழைவு வீதி,167,paved,false,true,false,true,verified
+seg-02,n-gate,n-gate-west,West Perimeter Walk,බටහිර වටපිට මාවත,மேற்கு சுற்று நடைபாதை,119,paved,false,true,false,true,verified
+seg-03,n-gate-west,n-medical,Medical Centre Access Road,වෛද්‍ය මධ්‍යස්ථාන පිවිසුම් මාවත,மருத்துவ மைய அணுகல் பாதை,94,paved,false,true,false,true,verified
+seg-04,n-gate,n-bank,Banking Pavilion Walk,බැංකු මධ්‍යස්ථාන මාවත,வங்கி மைய நடைபாதை,119,paved,false,true,false,true,verified
+seg-05,n-bank,n-admin,East Lawn Connector,නැගෙනහිර උද්‍යාන සම්බන්ධකය,கிழக்கு புல்வெளி இணைப்பு,140,paved,false,true,false,true,verified
+seg-06,n-bank,n-hostel-girls,East Hostel Lane,නැගෙනහිර නේවාසිකාගාර මාවත,கிழக்கு விடுதி சாலை,235,paved,false,false,false,false,verified
+seg-07,n-medical,n-canteen-main,Student Centre Path,ශිෂ්‍ය මධ්‍යස්ථාන මාවත,மாணவர் மைய பாதை,90,paved,false,true,false,true,verified
+seg-08,n-admin,n-canteen-main,Admin–Canteen Walkway,පරිපාලන–ආපනශාලා මාවත,நிர்வாகம்–உணவகம் பாதை,134,paved,false,true,false,true,verified
+seg-09,n-admin,n-auditorium,Auditorium Promenade,ශ්‍රවණාගාර මාවත,கலையரங்க நடைபாதை,99,paved,false,true,false,true,verified
+seg-10,n-admin,n-library,Central Academic Walk,මධ්‍යම අධ්‍යයන මාවත,மைய கல்வி நடைபாதை,103,paved,false,true,false,true,verified
+seg-11,n-auditorium,n-fssh,Humanities Courtyard Walk,මානවශාස්ත්‍ර මිදුල් මාවත,மானுடவியல் முற்றப் பாதை,100,paved,false,true,false,true,verified
+seg-12,n-auditorium,n-library,Library East Terrace,පුස්තකාල නැගෙනහිර මාවත,நூலக கிழக்கு நடைபாதை,86,interlock,true,false,false,true,verified
+seg-13,n-fssh,n-hostel-girls,FSSH–Hostel Shortcut,FSSH–නේවාසිකාගාර කෙටි මාවත,FSSH–விடுதி குறுக்கு வழி,168,gravel,true,false,false,true,verified
+seg-14,n-fssh,n-fms,Management Avenue,කළමනාකරණ මාවත,முகாமைத்துவ வீதி,120,paved,false,true,false,true,verified
+seg-15,n-canteen-main,n-cits,West Academic Walk,බටහිර අධ්‍යයන මාවත,மேற்கு கல்வி நடைபாதை,139,paved,false,true,false,true,verified
+seg-16,n-library,n-cits,Library–CITS Walkway,පුස්තකාල–CITS මාවත,நூலகம்–CITS நடைபாதை,99,paved,false,true,false,true,verified
+seg-17,n-cits,n-quad-steps,Science Quad Steps (Stairs),විද්‍යා මිදුල් පඩිපෙළ,அறிவியல் முற்றப் படிக்கட்டுகள்,50,steps,true,false,false,true,verified
+seg-18,n-quad-steps,n-fas-lh,Science Quad Upper Steps,විද්‍යා මිදුල් ඉහළ පඩිපෙළ,அறிவியல் முற்ற மேல் படிக்கட்டுகள்,79,steps,true,false,false,true,verified
+seg-19,n-quad-steps,n-fas,FAS East Terrace,FAS නැගෙනහිර මාවත,FAS கிழக்கு நடைபாதை,70,paved,false,true,false,true,verified
+seg-20,n-cits,n-fas,Applied Sciences Ramp Walk,ව්‍යවහාරික විද්‍යා බෑවුම් මාවත,பயன்பாட்டு அறிவியல் சாய்வுதள பாதை,111,paved,false,true,false,true,verified
+seg-21,n-fas,n-fas-lh,FAS Ramped Corridor,FAS බෑවුම් කොරිඩෝව,FAS சாய்வுதள நடைக்கூடம்,78,paved,false,true,false,true,verified
+seg-22,n-fas,n-fas-canteen,FAS Canteen Lane,FAS ආපනශාලා මාවත,FAS உணவக சாலை,102,gravel,false,false,false,false,pending
+seg-23,n-canteen-main,n-fas-canteen,West Shade Path,බටහිර සෙවණ මාවත,மேற்கு நிழல் பாதை,206,gravel,false,false,false,false,pending
+seg-24,n-library,n-north-hub,Central Academic Avenue (North),උතුරු මධ්‍යම අධ්‍යයන මාවත,வடக்கு மைய கல்வி வீதி,160,paved,false,true,false,true,verified
+seg-25,n-library,n-fms,Library–Management Path,පුස්තකාල–කළමනාකරණ මාවත,நூலகம்–முகாமைத்துவ பாதை,214,paved,false,true,false,true,verified
+seg-26,n-fms,n-fms-lh,East Academic Path,නැගෙනහිර අධ්‍යයන මාවත,கிழக்கு கல்வி பாதை,95,paved,false,false,false,false,verified
+seg-27,n-north-hub,n-fms-lh,North-East Campus Loop,ඊසානදිග පරිශ්‍ර මාවත,வடகிழக்கு வளாக சுற்றுப்பாதை,210,paved,false,true,false,true,verified
+seg-28,n-north-hub,n-fot,Technology Plaza Walk,තාක්ෂණ පීඨ මාවත,தொழில்நுட்ப வளாக நடைபாதை,90,paved,false,true,false,true,verified
+seg-29,n-north-hub,n-fas-lh,North Science Connector,උතුරු විද්‍යා සම්බන්ධක මාවත,வடக்கு அறிவியல் இணைப்பு பாதை,154,paved,false,true,false,true,verified
+seg-30,n-fas-lh,n-sports,Sports Ground Link,ක්‍රීඩා පිටි පිවිසුම් මාවත,விளையாட்டு மைதான இணைப்பு,75,paved,false,true,false,true,verified
+seg-31,n-fot,n-sports,North Campus Loop,උතුරු පරිශ්‍ර මාවත,வடக்கு வளாக சுற்றுப்பாதை,133,paved,false,true,false,true,verified
+seg-32,n-sports,n-hostel-boys,Dutugamunu Hostel Walk,දුටුගැමුණු නේවාසිකාගාර මාවත,துட்டகைமுனு விடுதி பாதை,168,paved,false,false,false,false,pending
+seg-33,n-fas-canteen,n-hostel-boys,West Hostel Shortcut,බටහිර නේවාසිකාගාර කෙටි මාවත,மேற்கு விடுதி குறுக்கு வழி,180,gravel,false,false,false,false,pending

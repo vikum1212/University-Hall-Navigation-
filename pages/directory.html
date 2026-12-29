@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en" data-base-path="../">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Campus Location Directory — Rajarata University of Sri Lanka</title>
+  <meta name="description" content="Search and filter faculties, lecture halls, libraries, hostels, canteens and campus services at Rajarata University of Sri Lanka." />
+  <link rel="icon" type="image/png" href="../assets/images/rusl-crest.png" />
+  <link rel="stylesheet" href="../css/variables.css" />
+  <link rel="stylesheet" href="../css/base.css" />
+  <link rel="stylesheet" href="../css/components.css" />
+  <link rel="stylesheet" href="../css/pages.css" />
+</head>
+<body>
+  <div id="site-header-root"></div>
+
+  <main id="main-content" class="container">
+    <section class="directory-header">
+      <h1 data-i18n="nav.directory">Directory</h1>
+
+      <form class="search-form" id="dir-search-form" role="search" style="margin-top:14px;">
+        <div class="search-input-wrap">
+          <label for="dir-search-input" class="sr-only" data-i18n="search.placeholder">Search campus locations</label>
+          <input
+            type="search"
+            id="dir-search-input"
+            class="search-input"
+            autocomplete="off"
+            data-i18n-placeholder="search.placeholder"
+            placeholder="Search building, faculty, hall (e.g. LH-1), or map ref (e.g. #05)..."
+          />
+          <button type="button" class="search-clear-btn" id="dir-search-clear" data-i18n-aria="search.clear" aria-label="Clear search">✕</button>
+        </div>
+        <button type="submit" class="btn btn-primary" data-i18n="search.button">Search</button>
+      </form>
+
+      <div class="chip-list" id="dir-recent-wrap" style="margin-top:12px;align-items:center;"></div>
+
+      <div class="filter-bar">
+        <div class="filter-group">
+          <label for="dir-category-select" class="sr-only" data-i18n="search.allCategories">Category</label>
+          <select id="dir-category-select" class="select-input"></select>
+        </div>
+
+        <div class="filter-group">
+          <label for="dir-sort-select" style="font-size:0.86rem;font-weight:700;color:var(--text-secondary);" data-i18n="search.sortBy">Sort by</label>
+          <select id="dir-sort-select" class="select-input">
+            <option value="relevance" data-i18n="search.sortRelevance">Relevance</option>
+            <option value="mapRef" data-i18n="search.sortMapRef">Map Ref #</option>
+            <option value="name" data-i18n="search.sortName">Name (A–Z)</option>
+          </select>
+        </div>
+
+        <label class="checkbox-label">
+          <input type="checkbox" id="dir-fav-only" />
+          <span data-i18n="search.favouritesOnly">Favourites only</span>
+        </label>
+      </div>
+    </section>
+
+    <div class="results-meta">
+      <div id="dir-results-count" role="status" aria-live="polite"></div>
+    </div>
+
+    <section class="cards-grid" id="dir-results-grid" aria-label="Campus location results"></section>
+  </main>
+
+  <div id="site-footer-root"></div>
+
+  <script src="../js/storage.js"></script>
+  <script src="../js/i18n.js"></script>
+  <script src="../js/data.js"></script>
+  <script src="../js/routing.js"></script>
+  <script src="../js/search.js"></script>
+  <script src="../js/share.js"></script>
+  <script src="../js/ui.js"></script>
+  <script src="../js/directory-page.js"></script>
+</body>
+</html>

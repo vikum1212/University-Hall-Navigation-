@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Student Residential Hostel">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#3B1D5E"/>
+      <stop offset="100%" stop-color="#6D3B96"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D5A3C"/>
+      <stop offset="100%" stop-color="#1B3A26"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg)"/>
+  <circle cx="535" cy="78" r="52" fill="#F8CF54" opacity="0.2"/>
+  <circle cx="535" cy="78" r="28" fill="#F8CF54" opacity="0.32"/>
+  <!-- Mihintale Distant Hills -->
+  <path d="M0 290 Q150 220 310 265 Q480 205 640 260 L640 420 L0 420 Z" fill="rgba(15,23,42,0.22)"/>
+  <!-- Campus Lawn -->
+  <rect x="0" y="296" width="640" height="124" fill="url(#ground)"/>
+  <!-- Campus Trees -->
+  <circle cx="88" cy="248" r="44" fill="#1F5132" opacity="0.85"/>
+  <circle cx="556" cy="242" r="48" fill="#1F5132" opacity="0.85"/>
+  <rect x="83" y="278" width="10" height="28" fill="#5C3D2E"/>
+  <rect x="551" y="274" width="10" height="32" fill="#5C3D2E"/>
+  <!-- Building -->
+  
+      <rect x="145" y="110" width="350" height="195" rx="6" fill="#FAF5FF"/>
+      <polygon points="130,115 320,70 510,115" fill="#581C87"/>
+      <rect x="170" y="132" width="40" height="26" rx="3" fill="#581C87" opacity="0.28"/><rect x="235" y="132" width="40" height="26" rx="3" fill="#581C87" opacity="0.28"/><rect x="300" y="132" width="40" height="26" rx="3" fill="#581C87" opacity="0.28"/><rect x="365" y="132" width="40" height="26" rx="3" fill="#581C87" opacity="0.28"/><rect x="430" y="132" width="40" height="26" rx="3" fill="#581C87" opacity="0.28"/><rect x="170" y="176" width="40" height="26" rx="3" fill="#581C87" opacity="0.28"/><rect x="235" y="176" width="40" height="26" rx="3" fill="#581C87" opacity="0.28"/><rect x="300" y="176" width="40" height="26" rx="3" fill="#581C87" opacity="0.28"/><rect x="365" y="176" width="40" height="26" rx="3" fill="#581C87" opacity="0.28"/><rect x="430" y="176" width="40" height="26" rx="3" fill="#581C87" opacity="0.28"/><rect x="170" y="220" width="40" height="26" rx="3" fill="#581C87" opacity="0.28"/><rect x="235" y="220" width="40" height="26" rx="3" fill="#581C87" opacity="0.28"/><rect x="300" y="220" width="40" height="26" rx="3" fill="#581C87" opacity="0.28"/><rect x="365" y="220" width="40" height="26" rx="3" fill="#581C87" opacity="0.28"/><rect x="430" y="220" width="40" height="26" rx="3" fill="#581C87" opacity="0.28"/>
+      <rect x="292" y="262" width="56" height="43" rx="3" fill="#581C87"/>
+    
+  <!-- Bottom Caption Ribbon -->
+  <rect x="0" y="338" width="640" height="82" fill="rgba(15,23,42,0.72)"/>
+  <rect x="28" y="354" width="4" height="48" rx="2" fill="#F8CF54"/>
+  <text x="44" y="376" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Student Residential Hostel</text>
+  <text x="44" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="rgba(255,255,255,0.82)">Mihintale On-Campus Accommodation • Rajarata University of Sri Lanka</text>
+</svg>

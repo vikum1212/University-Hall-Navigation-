@@ -1,0 +1,118 @@
+/* ==========================================================================
+   Rajarata University of Sri Lanka — Official Brand Design Tokens
+   Sampled directly from the official RUSL Crest & Trilingual Logo:
+   - Deep RUSL Maroon:  #800000 (dark #5C0000, hover #660000)
+   - Rajarata Gold:     #F8C810 (soft #FFF6CC, deep text #7A5400)
+   - Pun Kalasa Saffron:#F48442
+   - Manuscript Umber:  #502818
+   ========================================================================== */
+
+:root {
+  /* Official RUSL Brand Colors */
+  --rusl-maroon: #800000;
+  --rusl-maroon-dark: #5C0000;
+  --rusl-maroon-light: #A31414;
+  --rusl-gold: #F8C810;
+  --rusl-gold-dark: #D9A700;
+  --rusl-gold-soft: #FFF5C2;
+  --rusl-gold-text: #6E4B00;
+  --rusl-saffron: #F48442;
+  --rusl-umber: #502818;
+
+  /* Official Maroon Header Bar (provides AAA contrast for gold trilingual logo) */
+  --header-bg: linear-gradient(135deg, #660000 0%, #800000 58%, #6E0000 100%);
+  --header-text: #FFFDF7;
+  --header-text-muted: rgba(255, 248, 225, 0.86);
+  --header-surface: rgba(255, 255, 255, 0.13);
+  --header-surface-hover: rgba(255, 255, 255, 0.22);
+  --header-border: rgba(248, 200, 16, 0.42);
+
+  /* Semantic Light Theme Surfaces */
+  --bg-page: #FAF7F2;
+  --bg-surface: #FFFFFF;
+  --bg-surface-alt: #F4EEE5;
+  --bg-elevated: #FFFFFF;
+
+  /* Text Colors (WCAG AA+ contrast >= 4.5:1) */
+  --text-primary: #211815;
+  --text-secondary: #4E413B;
+  --text-muted: #695B54;
+  --text-on-brand: #FFFFFF;
+
+  /* Borders & Dividers */
+  --border-subtle: #E6DDD0;
+  --border-strong: #CCBFA9;
+
+  /* Status Colors (always paired with icons/text per NFR-016) */
+  --status-verified-bg: #DCFCE7;
+  --status-verified-text: #14532D;
+  --status-warning-bg: #FEF3C7;
+  --status-warning-text: #78350F;
+  --status-danger-bg: #FEE2E2;
+  --status-danger-text: #7F1D1D;
+  --status-info-bg: #DBEAFE;
+  --status-info-text: #1E3A8A;
+
+  /* Interactive Focus & Elevation */
+  --focus-ring: 0 0 0 3px rgba(248, 200, 16, 0.82);
+  --shadow-sm: 0 1px 2px rgba(40, 16, 10, 0.07);
+  --shadow-md: 0 6px 18px rgba(40, 16, 10, 0.10);
+  --shadow-lg: 0 14px 36px rgba(40, 16, 10, 0.16);
+
+  /* Typography */
+  --font-sans: 'Inter', 'Noto Sans Sinhala', 'Noto Sans Tamil', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+  --font-display: 'Merriweather', Georgia, 'Noto Serif Sinhala', 'Noto Serif Tamil', serif;
+
+  /* Radii & Spacing */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 18px;
+  --radius-pill: 999px;
+  --container-max: 1240px;
+  --header-height: 76px;
+}
+
+[data-theme="dark"] {
+  --rusl-maroon: #C82828;
+  --rusl-maroon-dark: #9B1616;
+  --rusl-maroon-light: #E24848;
+  --rusl-gold: #F8C810;
+  --rusl-gold-dark: #E0B200;
+  --rusl-gold-soft: rgba(248, 200, 16, 0.16);
+  --rusl-gold-text: #FDE047;
+  --rusl-saffron: #F48442;
+  --rusl-umber: #6E3B26;
+
+  --header-bg: linear-gradient(135deg, #4B0000 0%, #6B0000 58%, #520000 100%);
+  --header-text: #FFFDF7;
+  --header-text-muted: rgba(255, 248, 225, 0.85);
+  --header-surface: rgba(255, 255, 255, 0.11);
+  --header-surface-hover: rgba(255, 255, 255, 0.2);
+  --header-border: rgba(248, 200, 16, 0.5);
+
+  --bg-page: #141010;
+  --bg-surface: #1F1918;
+  --bg-surface-alt: #29211F;
+  --bg-elevated: #261E1D;
+
+  --text-primary: #F7F3EE;
+  --text-secondary: #D4C8BF;
+  --text-muted: #A99B92;
+  --text-on-brand: #FFFFFF;
+
+  --border-subtle: #3B2E2B;
+  --border-strong: #54423E;
+
+  --status-verified-bg: rgba(22, 163, 74, 0.22);
+  --status-verified-text: #86EFAC;
+  --status-warning-bg: rgba(248, 200, 16, 0.2);
+  --status-warning-text: #FDE68A;
+  --status-danger-bg: rgba(220, 38, 38, 0.24);
+  --status-danger-text: #FCA5A5;
+  --status-info-bg: rgba(37, 99, 235, 0.24);
+  --status-info-text: #BFDBFE;
+
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.4);
+  --shadow-md: 0 8px 22px rgba(0, 0, 0, 0.48);
+  --shadow-lg: 0 16px 40px rgba(0, 0, 0, 0.6);
+}

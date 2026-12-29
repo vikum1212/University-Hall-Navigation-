@@ -1,0 +1,37 @@
+{
+  "siteName": "Rajarata University of Sri Lanka — Campus Navigation",
+  "shortName": "RUSL Campus Map",
+  "campus": "Mihintale Campus, Anuradhapura, Sri Lanka",
+  "baseUrl": "https://ict2024130-ux.github.io/University-Hall-Navigation-/",
+  "defaultLanguage": "en",
+  "supportedLanguages": ["en", "si", "ta"],
+  "map": {
+    "center": [8.3592, 80.5048],
+    "defaultZoom": 17,
+    "minZoom": 15,
+    "maxZoom": 19,
+    "bounds": [
+      [8.3545, 80.4995],
+      [8.3640, 80.5105]
+    ],
+    "tileUrl": "https://tile.openstreetmap.org/{z}/{x}/{y}.png",
+    "tileAttribution": "&copy; <a href=\"https://www.openstreetmap.org/copyright\" target=\"_blank\" rel=\"noopener\">OpenStreetMap</a> contributors",
+    "tileMaxNativeZoom": 19,
+    "tileUsageNote": "Tiles provided via OpenStreetMap standard tile layer for development/review. Confirm dedicated tile provider terms before high-traffic production launch."
+  },
+  "navigation": {
+    "walkingSpeedsMps": {
+      "slow": 0.9,
+      "normal": 1.3,
+      "fast": 1.65
+    },
+    "defaultWalkingSpeed": "normal",
+    "rerouteDeviationMeters": 25,
+    "rerouteMinConsecutiveReadings": 2,
+    "maxAcceptableGpsAccuracyMeters": 45,
+    "arrivalRadiusMeters": 14,
+    "maxRouteAlternatives": 3
+  },
+  "dataVersion": "1.0.0",
+  "lastUpdated": "2026-12-29"
+}

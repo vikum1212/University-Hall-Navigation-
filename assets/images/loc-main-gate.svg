@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="Main Entrance Gate">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#1E3A5F"/>
+      <stop offset="100%" stop-color="#5B8FB9"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D5A3C"/>
+      <stop offset="100%" stop-color="#1B3A26"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg)"/>
+  <circle cx="535" cy="78" r="52" fill="#F8C810" opacity="0.2"/>
+  <circle cx="535" cy="78" r="28" fill="#F8C810" opacity="0.32"/>
+  <!-- Mihintale Distant Hills -->
+  <path d="M0 290 Q150 220 310 265 Q480 205 640 260 L640 420 L0 420 Z" fill="rgba(15,23,42,0.22)"/>
+  <!-- Campus Lawn -->
+  <rect x="0" y="296" width="640" height="124" fill="url(#ground)"/>
+  <!-- Campus Trees -->
+  <circle cx="88" cy="248" r="44" fill="#1F5132" opacity="0.85"/>
+  <circle cx="556" cy="242" r="48" fill="#1F5132" opacity="0.85"/>
+  <rect x="83" y="278" width="10" height="28" fill="#5C3D2E"/>
+  <rect x="551" y="274" width="10" height="32" fill="#5C3D2E"/>
+  <!-- Building -->
+  
+      <rect x="130" y="165" width="44" height="145" rx="4" fill="#F8F3E6"/>
+      <rect x="466" y="165" width="44" height="145" rx="4" fill="#F8F3E6"/>
+      <path d="M120 170 Q320 95 520 170 L520 192 Q320 125 120 192 Z" fill="#800000"/>
+      <rect x="174" y="255" width="292" height="12" rx="4" fill="#F8C810"/>
+      <circle cx="320" cy="146" r="18" fill="#F8C810"/>
+      <path d="M235 310 L290 250 L350 250 L405 310 Z" fill="rgba(255,255,255,0.22)"/>
+    
+  <!-- Bottom Caption Ribbon -->
+  <rect x="0" y="338" width="640" height="82" fill="rgba(15,23,42,0.72)"/>
+  <rect x="28" y="354" width="4" height="48" rx="2" fill="#F8C810"/>
+  <text x="44" y="376" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">Main Entrance Gate</text>
+  <text x="44" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="rgba(255,255,255,0.82)">A12 Highway • Security & Bus Halt • Rajarata University of Sri Lanka</text>
+</svg>

@@ -1,0 +1,22 @@
+id,lat,lng,label,verificationStatus
+n-gate,8.3568,80.5046,Main Gate Junction,verified
+n-gate-west,8.3572,80.5036,West Avenue Turn,verified
+n-medical,8.3578,80.503,Medical Centre Entrance,verified
+n-bank,8.3574,80.5055,Banking & ATM Pavilion,verified
+n-admin,8.3583,80.5046,Administration Lawn Junction,verified
+n-canteen-main,8.3585,80.5034,Main Canteen Plaza,verified
+n-auditorium,8.3587,80.5054,Main Auditorium Plaza,verified
+n-fssh,8.3586,80.5063,FSSH Courtyard,verified
+n-hostel-girls,8.3578,80.5076,Viharamahadevi Hostel Gate,verified
+n-library,8.3592,80.5048,Central Library Roundabout,verified
+n-cits,8.3596,80.504,CITS Courtyard,verified
+n-quad-steps,8.36,80.5038,Science Quad Steps,verified
+n-fas,8.3602,80.5032,Applied Sciences Main Arch,verified
+n-fas-canteen,8.36,80.5023,Applied Sciences Canteen Walk,pending
+n-fas-lh,8.3607,80.5037,Applied Sciences LH-1 Entrance,verified
+n-fms,8.3596,80.5067,Management Studies Entrance,verified
+n-fms-lh,8.3604,80.507,Management LH-1 Entrance,verified
+n-north-hub,8.3606,80.5051,North Academic Crossroads,verified
+n-fot,8.3614,80.5052,Faculty of Technology Plaza,verified
+n-sports,8.3613,80.504,Sports Pavilion Gate,verified
+n-hostel-boys,8.3616,80.5025,Dutugamunu Hostel Gate,pending

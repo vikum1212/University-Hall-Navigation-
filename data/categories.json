@@ -1,0 +1,112 @@
+[
+  {
+    "id": "faculties",
+    "icon": "graduation-cap",
+    "color": "#800000",
+    "name": {
+      "en": "Faculties & Academic Buildings",
+      "si": "පීඨ සහ අධ්‍යයන ගොඩනැගිලි",
+      "ta": "பீடங்கள் & கல்வி கட்டிடங்கள்"
+    }
+  },
+  {
+    "id": "lecture-halls",
+    "icon": "presentation",
+    "color": "#B45309",
+    "name": {
+      "en": "Lecture Halls & Classrooms",
+      "si": "දේශන ශාලා සහ පන්ති කාමර",
+      "ta": "விரிவுரை மண்டபங்கள் & வகுப்பறைகள்"
+    }
+  },
+  {
+    "id": "labs",
+    "icon": "flask",
+    "color": "#0F766E",
+    "name": {
+      "en": "Laboratories & Research Centres",
+      "si": "රසායනාගාර සහ පර්යේෂණ මධ්‍යස්ථාන",
+      "ta": "ஆய்வகங்கள் & ஆராய்ச்சி மையங்கள்"
+    }
+  },
+  {
+    "id": "libraries",
+    "icon": "book-open",
+    "color": "#1D4ED8",
+    "name": {
+      "en": "Libraries & Study Areas",
+      "si": "පුස්තකාල සහ අධ්‍යයන ප්‍රදේශ",
+      "ta": "நூலகங்கள் & படிப்பு பகுதிகள்"
+    }
+  },
+  {
+    "id": "admin",
+    "icon": "landmark",
+    "color": "#4338CA",
+    "name": {
+      "en": "Administrative Offices",
+      "si": "පරිපාලන කාර්යාල",
+      "ta": "நிர்வாக அலுவலகங்கள்"
+    }
+  },
+  {
+    "id": "hostels",
+    "icon": "home",
+    "color": "#7E22CE",
+    "name": {
+      "en": "Student Hostels & Accommodation",
+      "si": "ශිෂ්‍ය නේවාසිකාගාර",
+      "ta": "மாணவர் விடுதிகள்"
+    }
+  },
+  {
+    "id": "canteens",
+    "icon": "utensils",
+    "color": "#C2410C",
+    "name": {
+      "en": "Canteens & Food Facilities",
+      "si": "ආපනශාලා සහ ආහාර පහසුකම්",
+      "ta": "உணவகங்கள் & உணவு வசதிகள்"
+    }
+  },
+  {
+    "id": "medical",
+    "icon": "heart-pulse",
+    "color": "#DC2626",
+    "name": {
+      "en": "Medical Centre & Emergency",
+      "si": "වෛද්‍ය මධ්‍යස්ථානය සහ හදිසි සේවා",
+      "ta": "மருத்துவ மையம் & அவசர சேவைகள்"
+    }
+  },
+  {
+    "id": "parking",
+    "icon": "car",
+    "color": "#334155",
+    "name": {
+      "en": "Parking & Transportation",
+      "si": "වාහන නැවැත්වීම සහ ප්‍රවාහන",
+      "ta": "வாகன நிறுத்தம் & போக்குவரத்து"
+    }
+  },
+  {
+    "id": "sports",
+    "icon": "trophy",
+    "color": "#15803D",
+    "name": {
+      "en": "Sports & Recreation",
+      "si": "ක්‍රීඩා සහ විනෝදාස්වාදය",
+      "ta": "விளையாட்டு & பொழுதுபோக்கு"
+    }
+  },
+  {
+    "id": "banks-services",
+    "icon": "building-2",
+    "color": "#0369A1",
+    "name": {
+      "en": "Banks & Other Services",
+      "si": "බැංකු සහ අනෙකුත් සේවා",
+      "ta": "வங்கிகள் & பிற சேவைகள்"
+    }
+  }
+]

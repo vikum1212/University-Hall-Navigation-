@@ -1,0 +1,77 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 720" role="img" aria-label="Official Numbered Campus Map of Rajarata University of Sri Lanka, Mihintale">
+  <defs>
+    <pattern id="grid" width="50" height="50" patternUnits="userSpaceOnUse">
+      <path d="M 50 0 L 0 0 0 50" fill="none" stroke="#DCE5D7" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <!-- Background Terrain -->
+  <rect width="1000" height="720" fill="#F1F5EC"/>
+  <rect width="1000" height="720" fill="url(#grid)"/>
+
+  <!-- Campus Green Zones -->
+  <path d="M40 60 Q260 20 520 40 Q820 30 960 90 L960 620 L40 620 Z" fill="#E3EEDB" stroke="#9EB896" stroke-width="2"/>
+  <!-- Sports Ground Oval -->
+  <ellipse cx="400" cy="135" rx="95" ry="52" fill="#C7E4B8" stroke="#6E9E5B" stroke-width="2.5"/>
+  <text x="400" y="139" text-anchor="middle" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#2F5E2B">UNIVERSITY PLAYGROUND</text>
+
+  <!-- A12 Main Highway (South Boundary) -->
+  <rect x="0" y="645" width="1000" height="44" fill="#475569"/>
+  <line x1="0" y1="667" x2="1000" y2="667" stroke="#F8FAFC" stroke-width="2.5" stroke-dasharray="18 14"/>
+  <text x="190" y="672" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC" letter-spacing="1">← ANURADHAPURA (A12 HIGHWAY)</text>
+  <text x="690" y="672" font-family="system-ui, sans-serif" font-size="12" font-weight="700" fill="#F8FAFC" letter-spacing="1">MIHINTALE / TRINCOMALEE →</text>
+
+  <!-- Main Campus Paved Roads & Walkways -->
+  <g fill="none" stroke="#FFFFFF" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M500 645 L500 480 L520 365 L540 120"/>
+    <path d="M500 635 L350 570 L250 530 L310 445 L390 315 L280 265 L350 200 L400 130 L540 115"/>
+    <path d="M500 635 L610 560 L840 520"/>
+    <path d="M500 480 L590 425 L680 430 L730 315 L780 230 L540 210"/>
+    <path d="M500 480 L310 445"/>
+    <path d="M520 365 L390 315"/>
+    <path d="M520 365 L730 315"/>
+    <path d="M280 265 L160 295 L190 110 L400 130"/>
+  </g>
+  <g fill="none" stroke="#CBD5E1" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M500 645 L500 480 L520 365 L540 120"/>
+    <path d="M500 635 L350 570 L250 530 L310 445 L390 315 L280 265 L350 200 L400 130 L540 115"/>
+    <path d="M500 635 L610 560 L840 520"/>
+    <path d="M500 480 L590 425 L680 430 L730 315 L780 230 L540 210"/>
+    <path d="M500 480 L310 445"/>
+    <path d="M520 365 L390 315"/>
+    <path d="M520 365 L730 315"/>
+    <path d="M280 265 L160 295 L190 110 L400 130"/>
+  </g>
+
+  <!-- Stylized Building Footprints -->
+  <g fill="#D8CFC2" stroke="#800000" stroke-width="1.5">
+    <rect x="462" y="458" width="76" height="44" rx="4"/> <!-- Admin 02 -->
+    <rect x="486" y="344" width="68" height="44" rx="4"/> <!-- Library 03 -->
+    <rect x="235" y="242" width="88" height="48" rx="4"/> <!-- FAS 04 -->
+    <rect x="320" y="182" width="60" height="36" rx="4"/> <!-- FAS LH-1 05 -->
+    <rect x="690" y="294" width="82" height="44" rx="4"/> <!-- FMS 06 -->
+    <rect x="748" y="210" width="64" height="36" rx="4"/> <!-- FMS LH-1 07 -->
+    <rect x="642" y="408" width="76" height="42" rx="4"/> <!-- FSSH 08 -->
+    <rect x="498" y="92" width="86" height="44" rx="4"/>  <!-- FOT 09 -->
+    <rect x="360" y="296" width="58" height="36" rx="4"/> <!-- CITS 10 -->
+    <rect x="278" y="426" width="64" height="38" rx="4"/> <!-- Main Canteen 11 -->
+    <rect x="132" y="278" width="56" height="34" rx="4"/> <!-- FAS Canteen 12 -->
+    <rect x="218" y="512" width="64" height="36" rx="4"/> <!-- Medical 13 -->
+    <rect x="802" y="496" width="78" height="46" rx="4"/> <!-- Girls Hostel 14 -->
+    <rect x="150" y="88" width="80" height="42" rx="4"/>  <!-- Boys Hostel 15 -->
+    <rect x="578" y="540" width="64" height="36" rx="4"/> <!-- Bank 17 -->
+    <rect x="558" y="404" width="64" height="38" rx="4"/> <!-- Auditorium 18 -->
+  </g>
+
+  <!-- Title Cartouche -->
+  <rect x="24" y="20" width="315" height="68" rx="8" fill="#FFFFFF" fill-opacity="0.94" stroke="#800000" stroke-width="2"/>
+  <text x="40" y="46" font-family="Georgia, serif" font-size="15" font-weight="700" fill="#800000">RAJARATA UNIVERSITY OF SRI LANKA</text>
+  <text x="40" y="66" font-family="system-ui, sans-serif" font-size="12" font-weight="600" fill="#475569">OFFICIAL NUMBERED CAMPUS MAP • MIHINTALE</text>
+
+  <!-- Compass Rose -->
+  <g transform="translate(925, 68)">
+    <circle cx="0" cy="0" r="28" fill="#FFFFFF" fill-opacity="0.92" stroke="#800000" stroke-width="1.5"/>
+    <polygon points="0,-20 6,0 0,-4 -6,0" fill="#800000"/>
+    <polygon points="0,20 6,0 0,4 -6,0" fill="#94A3B8"/>
+    <text x="0" y="-22" text-anchor="middle" font-family="system-ui, sans-serif" font-size="10" font-weight="700" fill="#800000">N</text>
+  </g>
+</svg>

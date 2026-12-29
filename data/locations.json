@@ -1,0 +1,954 @@
+[
+  {
+    "id": "loc-main-gate",
+    "mapRef": "01",
+    "category": "parking",
+    "faculty": null,
+    "buildingNumber": "G-01",
+    "name": {
+      "en": "Main Entrance Gate & Bus Stop",
+      "si": "ප්‍රධාන පිවිසුම් දොරටුව සහ බස් නැවතුම්පොළ",
+      "ta": "முதன்மை நுழைவாயில் & பேருந்து நிறுத்தம்"
+    },
+    "aliases": [
+      "Main Gate",
+      "A12 Entrance",
+      "Mihintale Gate",
+      "Bus Halt",
+      "Security Post",
+      "ප්‍රධාන දොරටුව",
+      "பிரதான வாயில்"
+    ],
+    "description": {
+      "en": "Primary campus entrance along the Puttalam–Anuradhapura–Trincomalee (A12) highway with security checkpost, visitor orientation board, and main bus halt.",
+      "si": "A12 ප්‍රධාන මාර්ගයට මුහුණලා පිහිටි ප්‍රධාන විශ්වවිද්‍යාල පිවිසුම, ආරක්ෂක මුරපොළ සහ බස් නැවතුම්පොළ.",
+      "ta": "A12 நெடுஞ்சாலையை ஒட்டிய முதன்மை பல்கலைக்கழக நுழைவாயில், பாதுகாப்பு சோதனைச்சாவடி மற்றும் பேருந்து நிறுத்தம்."
+    },
+    "facilities": [
+      "24/7 Campus Security Post",
+      "Visitor Parking Zone",
+      "Public Bus Halt",
+      "Campus Map Notice Board"
+    ],
+    "roomsInfo": [
+      "Security Office (Ground Floor)",
+      "Visitor Pass Counter"
+    ],
+    "openingHours": "Open 24 hours (Visitor vehicle access 06:00 – 20:00)",
+    "entranceDetails": "Pedestrian walkway on the east side of the main vehicle barrier along Mihintale Entrance Drive.",
+    "lat": 8.3568,
+    "lng": 80.5046,
+    "mapX": 50,
+    "mapY": 88,
+    "routeNodeId": "n-gate",
+    "images": [
+      "assets/images/loc-main-gate.svg"
+    ],
+    "verificationStatus": "verified",
+    "accessibility": {
+      "status": "verified",
+      "wheelchairAccessible": true,
+      "hasRamp": true,
+      "notes": "Level paved pedestrian walkway from main road into campus avenue."
+    }
+  },
+  {
+    "id": "loc-admin-building",
+    "mapRef": "02",
+    "category": "admin",
+    "faculty": null,
+    "buildingNumber": "A-01",
+    "name": {
+      "en": "Senate & Administration Building",
+      "si": "සෙනෙට් සහ පරිපාලන ගොඩනැගිල්ල",
+      "ta": "செனட் & நிர்வாகக் கட்டிடம்"
+    },
+    "aliases": [
+      "Admin Block",
+      "Vice Chancellor Office",
+      "VC Office",
+      "Registrar",
+      "Bursar",
+      "Student Registration",
+      "පරිපාලන ගොඩනැගිල්ල",
+      "நிர்வாக கட்டிடம்"
+    ],
+    "description": {
+      "en": "Central administrative complex housing the Office of the Vice-Chancellor, Registrar, Bursar, Examinations Division, and Student Registration Branch.",
+      "si": "උපකුලපති කාර්යාලය, ලේඛකාධිකාරී, ගණකාධිකාරී, විභාග අංශය සහ ශිෂ්‍ය ලියාපදිංචි අංශය පිහිටි ප්‍රධාන පරිපාලන ගොඩනැගිල්ල.",
+      "ta": "துணைவேந்தர் அலுவலகம், பதிவாளர், நிதியாளர், தேர்வுப் பிரிவு மற்றும் மாணவர் பதிவுப் பிரிவு அமைந்துள்ள முதன்மை நிர்வாகக் கட்டிடம்."
+    },
+    "facilities": [
+      "Information Desk",
+      "Student Registration Counter",
+      "Examination Branch",
+      "Shaded Waiting Lobby",
+      "Ramp Access"
+    ],
+    "roomsInfo": [
+      "Ground Floor: Student Registration, Bursar Counter, Examinations",
+      "1st Floor: Vice-Chancellor's Office, Registrar, Senate Room"
+    ],
+    "openingHours": "Mon–Fri: 08:30 – 16:15 (Closed on Public Holidays)",
+    "entranceDetails": "Central covered portico facing the Administration Lawn. Paved ramp available on the western flank.",
+    "lat": 8.3583,
+    "lng": 80.5046,
+    "mapX": 50,
+    "mapY": 67,
+    "routeNodeId": "n-admin",
+    "images": [
+      "assets/images/loc-admin-building.svg"
+    ],
+    "verificationStatus": "verified",
+    "accessibility": {
+      "status": "verified",
+      "wheelchairAccessible": true,
+      "hasRamp": true,
+      "notes": "Verified concrete access ramp at western ground-floor entrance."
+    }
+  },
+  {
+    "id": "loc-main-library",
+    "mapRef": "03",
+    "category": "libraries",
+    "faculty": null,
+    "buildingNumber": "L-01",
+    "name": {
+      "en": "Main University Library",
+      "si": "ප්‍රධාන විශ්වවිද්‍යාල පුස්තකාලය",
+      "ta": "முதன்மைப் பல்கலைக்கழக நூலகம்"
+    },
+    "aliases": [
+      "Library",
+      "Central Library",
+      "Reading Room",
+      "Pushthakalaya",
+      "පුස්තකාලය",
+      "Noolagam",
+      "நூலகம்"
+    ],
+    "description": {
+      "en": "Central academic library serving all faculties with lending collections, quiet study halls, reference archives, e-library workstations, and photocopy facilities.",
+      "si": "සියලුම පීඨ සඳහා පොත් නිකුත් කිරීම, නිහඬ අධ්‍යයන ශාලා, විමර්ශන එකතු සහ ඩිජිටල් පුස්තකාල පහසුකම් සපයන ප්‍රධාන පුස්තකාලය.",
+      "ta": "அனைத்து பீடங்களுக்கும் நூல் இரவல், அமைதியான படிப்பு மண்டபங்கள், குறிப்புப் பிரிவு மற்றும் மின்-நூலக வசதிகளை வழங்கும் மைய நூலகம்."
+    },
+    "facilities": [
+      "Quiet Reading Halls",
+      "E-Library Terminals",
+      "Wi-Fi Study Area",
+      "Bag Storage Lockers",
+      "Accessible Entrance Ramp"
+    ],
+    "roomsInfo": [
+      "Ground Floor: Lending Counter, Bag Deposit, General Reading Area",
+      "1st Floor: Reference Section, Periodicals, Digital Repository"
+    ],
+    "openingHours": "Mon–Fri: 08:00 – 19:00 | Sat: 08:30 – 16:30",
+    "entranceDetails": "North-facing double glass doors off Central Academic Walk.",
+    "lat": 8.3592,
+    "lng": 80.5048,
+    "mapX": 52,
+    "mapY": 51,
+    "routeNodeId": "n-library",
+    "images": [
+      "assets/images/loc-main-library.svg"
+    ],
+    "verificationStatus": "verified",
+    "accessibility": {
+      "status": "verified",
+      "wheelchairAccessible": true,
+      "hasRamp": true,
+      "notes": "Step-free ground-floor entrance via tiled ramp."
+    }
+  },
+  {
+    "id": "loc-fas-main",
+    "mapRef": "04",
+    "category": "faculties",
+    "faculty": "Faculty of Applied Sciences",
+    "buildingNumber": "B-04",
+    "name": {
+      "en": "Faculty of Applied Sciences — Main Complex",
+      "si": "ව්‍යවහාරික විද්‍යා පීඨය — ප්‍රධාන සංකීර්ණය",
+      "ta": "பயன்பாட்டு அறிவியல் பீடம் — முதன்மை வளாகம்"
+    },
+    "aliases": [
+      "FAS",
+      "Applied Sciences",
+      "Science Faculty",
+      "Dean Office FAS",
+      "Physical Sciences",
+      "Biological Sciences",
+      "Computing FAS",
+      "ව්‍යවහාරික විද්‍යා පීඨය"
+    ],
+    "description": {
+      "en": "Academic headquarters of the Faculty of Applied Sciences housing the Dean's Office, departmental offices, faculty reading room, and core teaching wings.",
+      "si": "ව්‍යවහාරික විද්‍යා පීඨයේ පීඨාධිපති කාර්යාලය, අධ්‍යයන අංශ කාර්යාල සහ ප්‍රධාන ඉගැන්වීම් අංශ පිහිටි ගොඩනැගිලි සංකීර්ණය.",
+      "ta": "பயன்பாட்டு அறிவியல் பீடத்தின் பீடாதிபதி அலுவலகம், துறை அலுவலகங்கள் மற்றும் கல்விப் பிரிவுகள் அமைந்துள்ள கட்டிடம்."
+    },
+    "facilities": [
+      "Dean's Office",
+      "Department Offices",
+      "Faculty Library Annex",
+      "Student Notice Boards",
+      "Drinking Water Fountain"
+    ],
+    "roomsInfo": [
+      "Ground Floor: Dean's Office, FAS Board Room, Department of Computing",
+      "1st Floor: Department of Physical Sciences, Department of Biological Sciences"
+    ],
+    "openingHours": "Mon–Fri: 08:00 – 17:00",
+    "entranceDetails": "South-east main archway adjacent to Science Quad.",
+    "lat": 8.3602,
+    "lng": 80.5032,
+    "mapX": 28,
+    "mapY": 37,
+    "routeNodeId": "n-fas",
+    "images": [
+      "assets/images/loc-fas-main.svg"
+    ],
+    "verificationStatus": "verified",
+    "accessibility": {
+      "status": "verified",
+      "wheelchairAccessible": true,
+      "hasRamp": true,
+      "notes": "Paved ramp at the south-east archway connects to Science Quad."
+    }
+  },
+  {
+    "id": "loc-fas-lh1",
+    "mapRef": "05",
+    "category": "lecture-halls",
+    "faculty": "Faculty of Applied Sciences",
+    "buildingNumber": "B-04A",
+    "name": {
+      "en": "Main Lecture Hall (LH-1) — Applied Sciences",
+      "si": "ප්‍රධාන දේශන ශාලාව (LH-1) — ව්‍යවහාරික විද්‍යා",
+      "ta": "முதன்மை விரிவுரை மண்டபம் (LH-1) — பயன்பாட்டு அறிவியல்"
+    },
+    "aliases": [
+      "LH-1",
+      "LH1",
+      "FAS LH-1",
+      "Applied Science Lecture Hall",
+      "Lecture Hall 1 FAS",
+      "B-04A",
+      "දේශන ශාලාව"
+    ],
+    "description": {
+      "en": "Tiered main lecture hall building for Faculty of Applied Sciences undergraduate courses. Distinct from the Management Studies LH-1 building.",
+      "si": "ව්‍යවහාරික විද්‍යා පීඨයේ උපාධි දේශන සඳහා භාවිත කරන ප්‍රධාන දේශන ශාලා ගොඩනැගිල්ල.",
+      "ta": "பயன்பாட்டு அறிவியல் பீட இளங்கலை விரிவுரைகளுக்கான முதன்மை விரிவுரை மண்டபக் கட்டிடம்."
+    },
+    "facilities": [
+      "Multimedia Projection",
+      "Public Address System",
+      "Ceiling Cooling",
+      "Outdoor Covered Corridor"
+    ],
+    "roomsInfo": [
+      "Ground Floor: LH-1 (Main Auditorium-style Hall, 250 seats)",
+      "1st Floor: LH-2, Tutorial Room T-01, T-02"
+    ],
+    "openingHours": "Mon–Fri: 07:45 – 18:00 (During academic terms)",
+    "entranceDetails": "East entrance directly facing Science Quad steps (step-free access via north ramp path).",
+    "lat": 8.3607,
+    "lng": 80.5037,
+    "mapX": 35,
+    "mapY": 28,
+    "routeNodeId": "n-fas-lh",
+    "images": [
+      "assets/images/loc-lecture-hall.svg"
+    ],
+    "verificationStatus": "verified",
+    "accessibility": {
+      "status": "verified",
+      "wheelchairAccessible": true,
+      "hasRamp": true,
+      "notes": "North-side path avoids the Science Quad stairs and leads directly to the ramped doorway."
+    }
+  },
+  {
+    "id": "loc-fms-main",
+    "mapRef": "06",
+    "category": "faculties",
+    "faculty": "Faculty of Management Studies",
+    "buildingNumber": "B-09",
+    "name": {
+      "en": "Faculty of Management Studies",
+      "si": "කළමනාකරණ අධ්‍යයන පීඨය",
+      "ta": "முகாமைத்துவ கற்கைகள் பீடம்"
+    },
+    "aliases": [
+      "FMS",
+      "Management Faculty",
+      "Business Management",
+      "Accountancy",
+      "Tourism",
+      "කළමනාකරණ පීඨය"
+    ],
+    "description": {
+      "en": "Main academic complex for the Faculty of Management Studies, including the Dean's Office, Business Management, Accountancy, Finance, and Tourism departments.",
+      "si": "කළමනාකරණ අධ්‍යයන පීඨයේ පීඨාධිපති කාර්යාලය සහ ව්‍යාපාර, ගිණුම්කරණ හා සංචාරක අධ්‍යයන අංශ පිහිටි සංකීර්ණය.",
+      "ta": "முகாமைத்துவ கற்கைகள் பீடத்தின் பீடாதிபதி அலுவலகம் மற்றும் வணிக, கணக்கியல் துறைகள் அமைந்துள்ள வளாகம்."
+    },
+    "facilities": [
+      "Dean's Office",
+      "Seminar Rooms",
+      "Student Study Courtyard",
+      "Faculty Notice Boards"
+    ],
+    "roomsInfo": [
+      "Ground Floor: Dean's Office, Faculty Office, Seminar Hall S-1",
+      "1st & 2nd Floors: Academic Departments, Staff Rooms"
+    ],
+    "openingHours": "Mon–Fri: 08:00 – 17:00",
+    "entranceDetails": "West veranda entrance along Management Avenue.",
+    "lat": 8.3596,
+    "lng": 80.5067,
+    "mapX": 73,
+    "mapY": 44,
+    "routeNodeId": "n-fms",
+    "images": [
+      "assets/images/loc-fms-main.svg"
+    ],
+    "verificationStatus": "verified",
+    "accessibility": {
+      "status": "unknown",
+      "wheelchairAccessible": null,
+      "hasRamp": null,
+      "notes": "Upper-floor lift and doorway widths not yet verified on site."
+    }
+  },
+  {
+    "id": "loc-fms-lh1",
+    "mapRef": "07",
+    "category": "lecture-halls",
+    "faculty": "Faculty of Management Studies",
+    "buildingNumber": "B-09B",
+    "name": {
+      "en": "Main Lecture Hall (LH-1) — Management Studies",
+      "si": "ප්‍රධාන දේශන ශාලාව (LH-1) — කළමනාකරණ පීඨය",
+      "ta": "முதன்மை விரிவுரை மண்டபம் (LH-1) — முகாமைத்துவ பீடம்"
+    },
+    "aliases": [
+      "LH-1",
+      "LH1",
+      "FMS LH-1",
+      "Management Lecture Hall",
+      "Lecture Hall 1 FMS",
+      "B-09B"
+    ],
+    "description": {
+      "en": "Large undergraduate lecture hall block attached to the Faculty of Management Studies. Distinct from the Applied Sciences LH-1 building on the west side of campus.",
+      "si": "කළමනාකරණ අධ්‍යයන පීඨයට අයත් ප්‍රධාන දේශන ශාලා ගොඩනැගිල්ල.",
+      "ta": "முகாமைத்துவ கற்கைகள் பீடத்திற்குரிய முதன்மை விரிவுரை மண்டபக் கட்டிடம்."
+    },
+    "facilities": [
+      "Audio-Visual Lecture System",
+      "Shaded Foyer",
+      "Restrooms"
+    ],
+    "roomsInfo": [
+      "Ground Floor: FMS LH-1, FMS LH-2",
+      "1st Floor: FMS LH-3, Syndicate Rooms M-01 to M-04"
+    ],
+    "openingHours": "Mon–Fri: 08:00 – 18:00 (During academic terms)",
+    "entranceDetails": "South-west entrance off East Academic Path.",
+    "lat": 8.3604,
+    "lng": 80.507,
+    "mapX": 78,
+    "mapY": 32,
+    "routeNodeId": "n-fms-lh",
+    "images": [
+      "assets/images/loc-lecture-hall.svg"
+    ],
+    "verificationStatus": "verified",
+    "accessibility": {
+      "status": "unknown",
+      "wheelchairAccessible": null,
+      "hasRamp": null,
+      "notes": "Entrance ramp availability pending physical verification."
+    }
+  },
+  {
+    "id": "loc-fssh-main",
+    "mapRef": "08",
+    "category": "faculties",
+    "faculty": "Faculty of Social Sciences & Humanities",
+    "buildingNumber": "B-12",
+    "name": {
+      "en": "Faculty of Social Sciences & Humanities",
+      "si": "සමාජ විද්‍යා හා මානවශාස්ත්‍ර පීඨය",
+      "ta": "சமூக அறிவியல் & மானுடவியல் பீடம்"
+    },
+    "aliases": [
+      "FSSH",
+      "Social Sciences",
+      "Humanities",
+      "Arts Faculty",
+      "Archaeology",
+      "Economics",
+      "සමාජ විද්‍යා පීඨය"
+    ],
+    "description": {
+      "en": "Home of the Faculty of Social Sciences & Humanities, including Archaeology, Heritage Management, Economics, Languages, and Environmental Management.",
+      "si": "පුරාවිද්‍යා, උරුම කළමනාකරණ, ආර්ථික විද්‍යා සහ භාෂා අධ්‍යයන අංශ පිහිටි සමාජ විද්‍යා හා මානවශාස්ත්‍ර පීඨ ගොඩනැගිල්ල.",
+      "ta": "தொல்லியல், பாரம்பரிய முகாமைத்துவம், பொருளாதாரம் மற்றும் மொழித் துறைகள் அமைந்துள்ள சமூக அறிவியல் பீடம்."
+    },
+    "facilities": [
+      "Dean's Office",
+      "Language Lab",
+      "Archaeology Display Room",
+      "Open Study Courtyard"
+    ],
+    "roomsInfo": [
+      "Ground Floor: Dean's Office, FSSH Auditorium, Room H-101 to H-106",
+      "1st Floor: Department Offices, H-201 to H-208"
+    ],
+    "openingHours": "Mon–Fri: 08:00 – 17:00",
+    "entranceDetails": "North courtyard entrance facing Central Academic Walk.",
+    "lat": 8.3586,
+    "lng": 80.5063,
+    "mapX": 68,
+    "mapY": 60,
+    "routeNodeId": "n-fssh",
+    "images": [
+      "assets/images/loc-fssh-main.svg"
+    ],
+    "verificationStatus": "verified",
+    "accessibility": {
+      "status": "verified",
+      "wheelchairAccessible": true,
+      "hasRamp": true,
+      "notes": "Ground-floor courtyard and main entrance are step-free."
+    }
+  },
+  {
+    "id": "loc-fot-main",
+    "mapRef": "09",
+    "category": "faculties",
+    "faculty": "Faculty of Technology",
+    "buildingNumber": "B-15",
+    "name": {
+      "en": "Faculty of Technology",
+      "si": "තාක්ෂණ පීඨය",
+      "ta": "தொழில்நுட்ப பீடம்"
+    },
+    "aliases": [
+      "FOT",
+      "Technology Faculty",
+      "ICT",
+      "ICT Department",
+      "BST",
+      "ENT",
+      "BPT",
+      "තාක්ෂණ පීඨය",
+      "தொழில்நுட்ப பீடம்"
+    ],
+    "description": {
+      "en": "Modern academic and workshop complex for the Faculty of Technology, housing ICT, Engineering Technology, Bioprocess Technology, and Materials Technology.",
+      "si": "තොරතුරු හා සන්නිවේදන තාක්ෂණ, ඉංජිනේරු තාක්ෂණ සහ ජෛව ක්‍රියාවලි තාක්ෂණ අංශ පිහිටි තාක්ෂණ පීඨ සංකීර්ණය.",
+      "ta": "தகவல் தொடர்பு தொழில்நுட்பம், பொறியியல் தொழில்நுட்பம் மற்றும் உயிர்செயல்முறைத் துறைகள் கொண்ட தொழில்நுட்ப பீடம்."
+    },
+    "facilities": [
+      "Smart Lecture Theatres",
+      "ICT Computing Labs",
+      "Engineering Workshops",
+      "Accessible Ramp & Lift"
+    ],
+    "roomsInfo": [
+      "Ground Floor: Dean's Office, ICT Lab 01, Workshop Bay",
+      "1st Floor: ICT Lab 02, Tech Lecture Halls T-101 to T-104"
+    ],
+    "openingHours": "Mon–Fri: 08:00 – 17:30",
+    "entranceDetails": "Main plaza entrance on the northern technology corridor.",
+    "lat": 8.3614,
+    "lng": 80.5052,
+    "mapX": 54,
+    "mapY": 16,
+    "routeNodeId": "n-fot",
+    "images": [
+      "assets/images/loc-fot-main.svg"
+    ],
+    "verificationStatus": "verified",
+    "accessibility": {
+      "status": "verified",
+      "wheelchairAccessible": true,
+      "hasRamp": true,
+      "notes": "Modern step-free plaza entrance with verified concrete ramp."
+    }
+  },
+  {
+    "id": "loc-cits-lab",
+    "mapRef": "10",
+    "category": "labs",
+    "faculty": null,
+    "buildingNumber": "T-02",
+    "name": {
+      "en": "CITS — Centre for Information Technology Services",
+      "si": "තොරතුරු තාක්ෂණ සේවා මධ්‍යස්ථානය (CITS)",
+      "ta": "தகவல் தொழில்நுட்ப சேவைகள் மையம் (CITS)"
+    },
+    "aliases": [
+      "CITS",
+      "Computer Center",
+      "IT Center",
+      "LMS Helpdesk",
+      "WiFi Office",
+      "Network Lab",
+      "පරිගණක මධ්‍යස්ථානය"
+    ],
+    "description": {
+      "en": "University-wide IT support hub managing campus Wi-Fi, student email, LMS e-learning platforms, and general-access computer laboratories.",
+      "si": "විශ්වවිද්‍යාල Wi-Fi, ශිෂ්‍ය විද්‍යුත් තැපැල්, LMS සහ පොදු පරිගණක විද්‍යාගාර පවත්වාගෙන යන තොරතුරු තාක්ෂණ මධ්‍යස්ථානය.",
+      "ta": "பல்கலைக்கழக Wi-Fi, மாணவர் மின்னஞ்சல், LMS மற்றும் பொது கணினி ஆய்வகங்களை நிர்வகிக்கும் தகவல் தொழில்நுட்ப மையம்."
+    },
+    "facilities": [
+      "IT Helpdesk Counter",
+      "General Computing Lab",
+      "Campus Wi-Fi Support",
+      "Air-Conditioned Lab Rooms"
+    ],
+    "roomsInfo": [
+      "Ground Floor: Student IT Helpdesk, Lab A",
+      "1st Floor: Network Operations Centre, Lab B"
+    ],
+    "openingHours": "Mon–Fri: 08:30 – 16:30",
+    "entranceDetails": "South doorway immediately west of the Main Library courtyard.",
+    "lat": 8.3596,
+    "lng": 80.504,
+    "mapX": 39,
+    "mapY": 44,
+    "routeNodeId": "n-cits",
+    "images": [
+      "assets/images/loc-cits-lab.svg"
+    ],
+    "verificationStatus": "verified",
+    "accessibility": {
+      "status": "verified",
+      "wheelchairAccessible": true,
+      "hasRamp": true,
+      "notes": "Step-free ground-floor entrance directly off paved central walk."
+    }
+  },
+  {
+    "id": "loc-main-canteen",
+    "mapRef": "11",
+    "category": "canteens",
+    "faculty": null,
+    "buildingNumber": "C-01",
+    "name": {
+      "en": "Main Student Canteen & Milk Bar",
+      "si": "ප්‍රධාන ශිෂ්‍ය ආපනශාලාව සහ කිරිහල",
+      "ta": "முதன்மை மாணவர் உணவகம் & பாலகம்"
+    },
+    "aliases": [
+      "Canteen",
+      "Main Canteen",
+      "Milk Bar",
+      "Student Center Canteen",
+      "Food Court",
+      "ආපනශාලාව",
+      "உணவகம்"
+    ],
+    "description": {
+      "en": "Central campus dining hall serving breakfast, lunch, tea, snacks, and fresh dairy products at subsidized student prices near the Student Centre.",
+      "si": "ශිෂ්‍ය මධ්‍යස්ථානය අසල පිහිටි ප්‍රධාන ආපනශාලාව සහ කිරිහල.",
+      "ta": "மாணவர் மையம் அருகே காலை உணவு, மதிய உணவு மற்றும் சிற்றுண்டிகளை வழங்கும் முதன்மை உணவகம்."
+    },
+    "facilities": [
+      "Subsidized Meals",
+      "Fresh Milk Bar",
+      "Covered Seating Area",
+      "Handwashing Stations"
+    ],
+    "roomsInfo": [
+      "Open Dining Hall (Ground Floor)",
+      "Milk Bar Counter (East Veranda)"
+    ],
+    "openingHours": "Daily: 06:30 – 20:30",
+    "entranceDetails": "Open covered walkway on the south side of Student Centre Plaza.",
+    "lat": 8.3585,
+    "lng": 80.5034,
+    "mapX": 31,
+    "mapY": 62,
+    "routeNodeId": "n-canteen-main",
+    "images": [
+      "assets/images/loc-canteen.svg"
+    ],
+    "verificationStatus": "verified",
+    "accessibility": {
+      "status": "verified",
+      "wheelchairAccessible": true,
+      "hasRamp": true,
+      "notes": "Level outdoor apron entrance with wide aisle seating."
+    }
+  },
+  {
+    "id": "loc-fas-canteen",
+    "mapRef": "12",
+    "category": "canteens",
+    "faculty": "Faculty of Applied Sciences",
+    "buildingNumber": "C-02",
+    "name": {
+      "en": "Applied Sciences Canteen",
+      "si": "ව්‍යවහාරික විද්‍යා ආපනශාලාව",
+      "ta": "பயன்பாட்டு அறிவியல் உணவகம்"
+    },
+    "aliases": [
+      "Canteen",
+      "FAS Canteen",
+      "Science Canteen",
+      "Tea Room FAS",
+      "විද්‍යා පීඨ ආපනශාලාව"
+    ],
+    "description": {
+      "en": "Faculty-level canteen located beside the Applied Sciences complex offering quick meals, tea, and snacks between lab and lecture sessions.",
+      "si": "ව්‍යවහාරික විද්‍යා පීඨ සංකීර්ණය අසල පිහිටි පීඨ ආපනශාලාව.",
+      "ta": "பயன்பாட்டு அறிவியல் பீடத்தின் அருகிலுள்ள பீட உணவகம்."
+    },
+    "facilities": [
+      "Quick Snacks & Tea",
+      "Lunch Packets",
+      "Shaded Outdoor Benches"
+    ],
+    "roomsInfo": [
+      "Single-Storey Serving Counter & Seating"
+    ],
+    "openingHours": "Mon–Fri: 07:00 – 18:00",
+    "entranceDetails": "North walkway alongside the Applied Sciences parking strip.",
+    "lat": 8.36,
+    "lng": 80.5023,
+    "mapX": 16,
+    "mapY": 41,
+    "routeNodeId": "n-fas-canteen",
+    "images": [
+      "assets/images/loc-canteen.svg"
+    ],
+    "verificationStatus": "pending",
+    "accessibility": {
+      "status": "unknown",
+      "wheelchairAccessible": null,
+      "hasRamp": null,
+      "notes": "Surface grading at doorway pending field verification."
+    }
+  },
+  {
+    "id": "loc-medical-centre",
+    "mapRef": "13",
+    "category": "medical",
+    "faculty": null,
+    "buildingNumber": "M-01",
+    "name": {
+      "en": "University Medical Centre",
+      "si": "විශ්වවිද්‍යාල වෛද්‍ය මධ්‍යස්ථානය",
+      "ta": "பல்கலைக்கழக மருத்துவ மையம்"
+    },
+    "aliases": [
+      "Medical Center",
+      "Health Center",
+      "Doctor",
+      "Clinic",
+      "Emergency",
+      "First Aid",
+      "වෛද්‍ය මධ්‍යස්ථානය",
+      "மருத்துவ மையம்"
+    ],
+    "description": {
+      "en": "On-campus health clinic providing outpatient consultations, first aid, emergency triage, and student medical certification services.",
+      "si": "බාහිර රෝගී ප්‍රතිකාර, ප්‍රථමාධාර සහ හදිසි වෛද්‍ය සේවා සපයන විශ්වවිද්‍යාල වෛද්‍ය මධ්‍යස්ථානය.",
+      "ta": "வெளிநோயாளர் சிகிச்சை, முதலுதவி மற்றும் அவசர மருத்துவ சேவைகளை வழங்கும் வளாக மருத்துவ மையம்."
+    },
+    "facilities": [
+      "Outpatient Clinic",
+      "Emergency First Aid",
+      "Ambulance Drop-off Bay",
+      "Pharmacy Counter",
+      "Wheelchair Ramp"
+    ],
+    "roomsInfo": [
+      "Ground Floor: Reception, Doctor Consultation Rooms 1 & 2, Dressing Room, Pharmacy"
+    ],
+    "openingHours": "Mon–Fri: 08:30 – 16:30 | Emergency on-call via Security",
+    "entranceDetails": "Covered ambulance bay and ramped front entrance off West Campus Road.",
+    "lat": 8.3578,
+    "lng": 80.503,
+    "mapX": 25,
+    "mapY": 74,
+    "routeNodeId": "n-medical",
+    "images": [
+      "assets/images/loc-medical-centre.svg"
+    ],
+    "verificationStatus": "verified",
+    "accessibility": {
+      "status": "verified",
+      "wheelchairAccessible": true,
+      "hasRamp": true,
+      "notes": "Verified wide wheelchair ramp and ambulance drop-off zone."
+    }
+  },
+  {
+    "id": "loc-viharamahadevi-hostel",
+    "mapRef": "14",
+    "category": "hostels",
+    "faculty": null,
+    "buildingNumber": "H-01",
+    "name": {
+      "en": "Viharamahadevi Girls' Hostel Complex",
+      "si": "විහාරමහාදේවී ශිෂ්‍යා නේවාසිකාගාර සංකීර්ණය",
+      "ta": "விஹாரமகாதேவி மகளிர் விடுதி வளாகம்"
+    },
+    "aliases": [
+      "Viharamahadevi Hostel",
+      "Girls Hostel",
+      "Women's Hostel",
+      "Hemamali Hostel",
+      "Hostel Canteen",
+      "නේවාසිකාගාරය",
+      "விடுதி"
+    ],
+    "description": {
+      "en": "On-campus female undergraduate residential hostel complex featuring study common rooms, warden office, and an adjacent hostel canteen.",
+      "si": "උපාධි අපේක්ෂිකාවන් සඳහා වන ප්‍රධාන නේවාසිකාගාර සංකීර්ණය.",
+      "ta": "மாணவிகளுக்கான முதன்மை வளாக குடியிருப்பு விடுதி வளாகம்."
+    },
+    "facilities": [
+      "Sub-Warden Office",
+      "Common Study Area",
+      "Hostel Canteen",
+      "24/7 Security Gate"
+    ],
+    "roomsInfo": [
+      "Residential Blocks A, B & C (Entry restricted to residents & authorized visitors at gate)"
+    ],
+    "openingHours": null,
+    "entranceDetails": "Main hostel security gate along East Hostel Lane.",
+    "lat": 8.3578,
+    "lng": 80.5076,
+    "mapX": 84,
+    "mapY": 72,
+    "routeNodeId": "n-hostel-girls",
+    "images": [
+      "assets/images/loc-hostel.svg"
+    ],
+    "verificationStatus": "verified",
+    "accessibility": {
+      "status": "unknown",
+      "wheelchairAccessible": null,
+      "hasRamp": null,
+      "notes": "Outer lane paved; internal residential block access not verified."
+    }
+  },
+  {
+    "id": "loc-dutugamunu-hostel",
+    "mapRef": "15",
+    "category": "hostels",
+    "faculty": null,
+    "buildingNumber": "H-02",
+    "name": {
+      "en": "Dutugamunu Boys' Hostel Complex",
+      "si": "දුටුගැමුණු ශිෂ්‍ය නේවාසිකාගාර සංකීර්ණය",
+      "ta": "துட்டகைமுனு ஆண்கள் விடுதி வளாகம்"
+    },
+    "aliases": [
+      "Dutugamunu Hostel",
+      "Boys Hostel",
+      "Men's Hostel",
+      "North Hostel",
+      "පිරිමි නේවාසිකාගාරය"
+    ],
+    "description": {
+      "en": "Male undergraduate residential hostel complex located on the north-west quadrant of the Mihintale premises near the sports grounds.",
+      "si": "විශ්වවිද්‍යාල ක්‍රීඩා පිටිය ආසන්නයේ පිහිටි පිරිමි ශිෂ්‍ය නේවාසිකාගාර සංකීර්ණය.",
+      "ta": "விளையாட்டு மைதானத்திற்கு அருகிலுள்ள ஆண்கள் மாணவர் விடுதி வளாகம்."
+    },
+    "facilities": [
+      "Sub-Warden Office",
+      "TV & Recreation Room",
+      "Bicycle Rack",
+      "Security Checkpoint"
+    ],
+    "roomsInfo": [
+      "Residential Wings North & South (Outdoor gate destination only)"
+    ],
+    "openingHours": null,
+    "entranceDetails": "South-east main entrance gate facing Sports Ground Link.",
+    "lat": 8.3616,
+    "lng": 80.5025,
+    "mapX": 19,
+    "mapY": 15,
+    "routeNodeId": "n-hostel-boys",
+    "images": [
+      "assets/images/loc-hostel.svg"
+    ],
+    "verificationStatus": "pending",
+    "accessibility": {
+      "status": "unknown",
+      "wheelchairAccessible": null,
+      "hasRamp": null,
+      "notes": "Pending accessibility verification."
+    }
+  },
+  {
+    "id": "loc-playground",
+    "mapRef": "16",
+    "category": "sports",
+    "faculty": null,
+    "buildingNumber": "S-01",
+    "name": {
+      "en": "University Playground & Sports Pavilion",
+      "si": "විශ්වවිද්‍යාල ක්‍රීඩා පිටිය සහ ක්‍රීඩා මණ්ඩපය",
+      "ta": "பல்கலைக்கழக விளையாட்டு மைதானம் & அரங்கம்"
+    },
+    "aliases": [
+      "Playground",
+      "Ground",
+      "Sports Complex",
+      "Physical Education",
+      "Gymnasium",
+      "Pavilion",
+      "ක්‍රීඩා පිටිය",
+      "மைதானம்"
+    ],
+    "description": {
+      "en": "Main athletic field, cricket/football pitch, pavilion, and Physical Education Unit hosting inter-faculty championships and daily student sports.",
+      "si": "අන්තර් පීඨ ක්‍රීඩා තරඟ සහ දෛනික ක්‍රීඩා කටයුතු පැවැත්වෙන ප්‍රධාන ක්‍රීඩා පිටිය සහ ශාරීරික අධ්‍යාපන අංශය.",
+      "ta": "பீடங்களுக்கு இடையிலான விளையாட்டுப் போட்டிகள் நடைபெறும் முதன்மை விளையாட்டு மைதானம் மற்றும் உடற்கல்விப் பிரிவு."
+    },
+    "facilities": [
+      "Athletics Track",
+      "Sports Pavilion",
+      "Physical Education Unit Office",
+      "Outdoor Fitness Area"
+    ],
+    "roomsInfo": [
+      "Pavilion Ground Floor: Physical Education Office, Equipment Room, Changing Rooms"
+    ],
+    "openingHours": "Daily: 06:00 – 18:30",
+    "entranceDetails": "East spectator gate beside the Sports Pavilion.",
+    "lat": 8.3613,
+    "lng": 80.504,
+    "mapX": 40,
+    "mapY": 18,
+    "routeNodeId": "n-sports",
+    "images": [
+      "assets/images/loc-playground.svg"
+    ],
+    "verificationStatus": "verified",
+    "accessibility": {
+      "status": "verified",
+      "wheelchairAccessible": true,
+      "hasRamp": true,
+      "notes": "Level paved approach from North Campus Loop to the spectator pavilion."
+    }
+  },
+  {
+    "id": "loc-bank-atm",
+    "mapRef": "17",
+    "category": "banks-services",
+    "faculty": null,
+    "buildingNumber": "SV-01",
+    "name": {
+      "en": "Campus Banking & ATM Centre (BOC / People's Bank)",
+      "si": "විශ්වවිද්‍යාල බැංකු සහ ATM මධ්‍යස්ථානය (BOC / මහජන බැංකුව)",
+      "ta": "வளாக வங்கி & ATM மையம் (BOC / மக்கள் வங்கி)"
+    },
+    "aliases": [
+      "Bank",
+      "ATM",
+      "BOC",
+      "Bank of Ceylon",
+      "Peoples Bank",
+      "People's Bank",
+      "Post Office",
+      "Bookshop",
+      "බැංකුව",
+      "வங்கி"
+    ],
+    "description": {
+      "en": "On-campus financial and student services pavilion housing Bank of Ceylon & People's Bank teller/ATM units along with campus postal and stationery services.",
+      "si": "ලංකා බැංකුව, මහජන බැංකුව ATM පහසුකම් සහ ශිෂ්‍ය සේවා පිහිටි මධ්‍යස්ථානය.",
+      "ta": "இலங்கை வங்கி & மக்கள் வங்கி ATM இயந்திரங்கள் மற்றும் மாணவர் சேவை மையம்."
+    },
+    "facilities": [
+      "24/7 ATM Machines",
+      "Student Fee Deposit Counter",
+      "Campus Postal Counter",
+      "Photocopy & Stationery"
+    ],
+    "roomsInfo": [
+      "Ground Floor: BOC ATM & Counter, People's Bank ATM, Post & Stationery Desk"
+    ],
+    "openingHours": "ATMs: 24 hours | Bank Counters: Mon–Fri 09:00 – 15:00",
+    "entranceDetails": "Front veranda facing the Main Entrance Avenue.",
+    "lat": 8.3574,
+    "lng": 80.5055,
+    "mapX": 61,
+    "mapY": 78,
+    "routeNodeId": "n-bank",
+    "images": [
+      "assets/images/loc-bank-atm.svg"
+    ],
+    "verificationStatus": "verified",
+    "accessibility": {
+      "status": "verified",
+      "wheelchairAccessible": true,
+      "hasRamp": true,
+      "notes": "Paved low-slope entry directly to the ATM booths."
+    }
+  },
+  {
+    "id": "loc-main-auditorium",
+    "mapRef": "18",
+    "category": "lecture-halls",
+    "faculty": null,
+    "buildingNumber": "A-02",
+    "name": {
+      "en": "Main University Auditorium",
+      "si": "ප්‍රධාන විශ්වවිද්‍යාල ශ්‍රවණාගාරය",
+      "ta": "முதன்மைப் பல்கலைக்கழக கலையரங்கம்"
+    },
+    "aliases": [
+      "Auditorium",
+      "Convocation Hall",
+      "Main Hall",
+      "Ceremony Hall",
+      "ශ්‍රවණාගාරය",
+      "கலையரங்கம்"
+    ],
+    "description": {
+      "en": "Flagship ceremonial and conference auditorium used for orientations, guest lectures, cultural events, and university convocations.",
+      "si": "උපාධි ප්‍රදානෝත්සව, සම්මන්ත්‍රණ සහ ප්‍රධාන විශ්වවිද්‍යාල උත්සව පවත්වන ප්‍රධාන ශ්‍රවණාගාරය.",
+      "ta": "பட்டமளிப்பு விழாக்கள், கருத்தரங்குகள் மற்றும் சிறப்பு நிகழ்வுகள் நடைபெறும் முதன்மை கலையரங்கம்."
+    },
+    "facilities": [
+      "Main Auditorium Seating",
+      "Conference Foyer",
+      "Audio-Visual Control",
+      "Accessible Side Entrance"
+    ],
+    "roomsInfo": [
+      "Ground Floor: Main Foyer, Auditorium Hall",
+      "Balcony Level: Upper Seating"
+    ],
+    "openingHours": "Open during scheduled events and ceremonies",
+    "entranceDetails": "Grand southern entrance plaza beside Administration Building.",
+    "lat": 8.3587,
+    "lng": 80.5054,
+    "mapX": 59,
+    "mapY": 59,
+    "routeNodeId": "n-auditorium",
+    "images": [
+      "assets/images/loc-auditorium.svg"
+    ],
+    "verificationStatus": "verified",
+    "accessibility": {
+      "status": "verified",
+      "wheelchairAccessible": true,
+      "hasRamp": true,
+      "notes": "Verified side ramp connecting the auditorium foyer to Central Walk."
+    }
+  }
+]

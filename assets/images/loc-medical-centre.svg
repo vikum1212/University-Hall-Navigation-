@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 420" role="img" aria-label="University Medical Centre">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="0.8" y2="1">
+      <stop offset="0%" stop-color="#63171B"/>
+      <stop offset="100%" stop-color="#B91C1C"/>
+    </linearGradient>
+    <linearGradient id="ground" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2D5A3C"/>
+      <stop offset="100%" stop-color="#1B3A26"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="420" fill="url(#bg)"/>
+  <circle cx="535" cy="78" r="52" fill="#FFFFFF" opacity="0.2"/>
+  <circle cx="535" cy="78" r="28" fill="#FFFFFF" opacity="0.32"/>
+  <!-- Mihintale Distant Hills -->
+  <path d="M0 290 Q150 220 310 265 Q480 205 640 260 L640 420 L0 420 Z" fill="rgba(15,23,42,0.22)"/>
+  <!-- Campus Lawn -->
+  <rect x="0" y="296" width="640" height="124" fill="url(#ground)"/>
+  <!-- Campus Trees -->
+  <circle cx="88" cy="248" r="44" fill="#1F5132" opacity="0.85"/>
+  <circle cx="556" cy="242" r="48" fill="#1F5132" opacity="0.85"/>
+  <rect x="83" y="278" width="10" height="28" fill="#5C3D2E"/>
+  <rect x="551" y="274" width="10" height="32" fill="#5C3D2E"/>
+  <!-- Building -->
+  
+      <rect x="165" y="150" width="310" height="155" rx="8" fill="#FFFFFF"/>
+      <rect x="150" y="138" width="340" height="22" rx="4" fill="#991B1B"/>
+      <rect x="292" y="178" width="56" height="56" rx="10" fill="#DC2626"/>
+      <rect x="313" y="188" width="14" height="36" rx="2" fill="#FFFFFF"/>
+      <rect x="302" y="199" width="36" height="14" rx="2" fill="#FFFFFF"/>
+      <rect x="200" y="185" width="58" height="45" rx="4" fill="#E2E8F0"/>
+      <rect x="382" y="185" width="58" height="45" rx="4" fill="#E2E8F0"/>
+      <rect x="290" y="248" width="60" height="57" rx="4" fill="#CBD5E1"/>
+    
+  <!-- Bottom Caption Ribbon -->
+  <rect x="0" y="338" width="640" height="82" fill="rgba(15,23,42,0.72)"/>
+  <rect x="28" y="354" width="4" height="48" rx="2" fill="#FFFFFF"/>
+  <text x="44" y="376" font-family="system-ui, -apple-system, sans-serif" font-size="22" font-weight="700" fill="#FFFFFF">University Medical Centre</text>
+  <text x="44" y="400" font-family="system-ui, -apple-system, sans-serif" font-size="14" fill="rgba(255,255,255,0.82)">Building M-01 • Health & First Aid • Rajarata University of Sri Lanka</text>
+</svg>

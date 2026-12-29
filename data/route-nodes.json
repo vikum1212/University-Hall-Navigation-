@@ -1,0 +1,149 @@
+[
+  {
+    "id": "n-gate",
+    "lat": 8.3568,
+    "lng": 80.5046,
+    "label": "Main Gate Junction",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-gate-west",
+    "lat": 8.3572,
+    "lng": 80.5036,
+    "label": "West Avenue Turn",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-medical",
+    "lat": 8.3578,
+    "lng": 80.503,
+    "label": "Medical Centre Entrance",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-bank",
+    "lat": 8.3574,
+    "lng": 80.5055,
+    "label": "Banking & ATM Pavilion",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-admin",
+    "lat": 8.3583,
+    "lng": 80.5046,
+    "label": "Administration Lawn Junction",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-canteen-main",
+    "lat": 8.3585,
+    "lng": 80.5034,
+    "label": "Main Canteen Plaza",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-auditorium",
+    "lat": 8.3587,
+    "lng": 80.5054,
+    "label": "Main Auditorium Plaza",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-fssh",
+    "lat": 8.3586,
+    "lng": 80.5063,
+    "label": "FSSH Courtyard",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-hostel-girls",
+    "lat": 8.3578,
+    "lng": 80.5076,
+    "label": "Viharamahadevi Hostel Gate",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-library",
+    "lat": 8.3592,
+    "lng": 80.5048,
+    "label": "Central Library Roundabout",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-cits",
+    "lat": 8.3596,
+    "lng": 80.504,
+    "label": "CITS Courtyard",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-quad-steps",
+    "lat": 8.36,
+    "lng": 80.5038,
+    "label": "Science Quad Steps",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-fas",
+    "lat": 8.3602,
+    "lng": 80.5032,
+    "label": "Applied Sciences Main Arch",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-fas-canteen",
+    "lat": 8.36,
+    "lng": 80.5023,
+    "label": "Applied Sciences Canteen Walk",
+    "verificationStatus": "pending"
+  },
+  {
+    "id": "n-fas-lh",
+    "lat": 8.3607,
+    "lng": 80.5037,
+    "label": "Applied Sciences LH-1 Entrance",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-fms",
+    "lat": 8.3596,
+    "lng": 80.5067,
+    "label": "Management Studies Entrance",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-fms-lh",
+    "lat": 8.3604,
+    "lng": 80.507,
+    "label": "Management LH-1 Entrance",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-north-hub",
+    "lat": 8.3606,
+    "lng": 80.5051,
+    "label": "North Academic Crossroads",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-fot",
+    "lat": 8.3614,
+    "lng": 80.5052,
+    "label": "Faculty of Technology Plaza",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-sports",
+    "lat": 8.3613,
+    "lng": 80.504,
+    "label": "Sports Pavilion Gate",
+    "verificationStatus": "verified"
+  },
+  {
+    "id": "n-hostel-boys",
+    "lat": 8.3616,
+    "lng": 80.5025,
+    "label": "Dutugamunu Hostel Gate",
+    "verificationStatus": "pending"
+  }
+]
