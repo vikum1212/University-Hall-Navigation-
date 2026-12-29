@@ -346,16 +346,28 @@ function generateSharePages() {
   <link rel="stylesheet" href="../../css/components.css" />
 </head>
 <body style="display:flex;align-items:center;justify-content:center;padding:24px;">
-  <main style="max-width:560px;width:100%;">
+  <main style="max-width:720px;width:100%;">
     <div class="share-preview-card">
       <div class="share-preview-details">
+        <div class="share-preview-brand">
+          <img src="../../assets/images/rusl-crest.png" alt="RUSL Crest" />
+          <div class="share-preview-campus">Rajarata University of Sri Lanka<br/><span style="font-weight:600;color:var(--text-muted);">Mihintale Campus</span></div>
+        </div>
         <h1 class="share-preview-title">${escapeHtml(loc.name.en)}</h1>
-        <div class="share-preview-meta">${escapeHtml(metaParts.join(' • '))}</div>
-        <div class="share-preview-campus">Rajarata University of Sri Lanka — Mihintale Campus</div>
-        <a class="btn btn-primary btn-sm" style="margin-top:10px;align-self:flex-start;" href="${escapeHtml(targetHref)}">Open Location Details</a>
+        ${loc.faculty ? `<div class="share-preview-faculty">${escapeHtml(loc.faculty)}</div>` : ''}
+        <div class="share-preview-info">
+          <div>${escapeHtml(metaParts.join(' • '))}</div>
+          ${loc.entranceDetails ? `<div><strong>Entrance:</strong> ${escapeHtml(loc.entranceDetails)}</div>` : ''}
+        </div>
+        <div class="share-preview-site-box">
+          <div class="share-preview-site-label">Campus Navigation Site</div>
+          <a class="share-preview-link" href="${escapeHtml(targetHref)}">${escapeHtml(shareUrl)}</a>
+        </div>
+        <a class="btn btn-primary btn-sm" style="margin-top:8px;align-self:flex-start;" href="${escapeHtml(targetHref)}">Open Location Details</a>
       </div>
-      <div class="share-preview-thumb">
-        <img src="../../${escapeHtml(imageRel)}" alt="${escapeHtml(loc.name.en)}" width="160" height="120" />
+      <div class="share-preview-media">
+        <img src="../../${escapeHtml(imageRel)}" alt="${escapeHtml(loc.name.en)}" />
+        <span class="share-preview-media-badge">Map Ref #${escapeHtml(loc.mapRef)}</span>
       </div>
     </div>
   </main>

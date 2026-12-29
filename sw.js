@@ -8,7 +8,7 @@
    - External OpenStreetMap tiles are intentionally NOT promised offline.
    ========================================================================== */
 
-const CACHE_NAME = 'rusl-campus-nav-v3';
+const CACHE_NAME = 'rusl-campus-nav-v4';
 
 const APP_SHELL_ASSETS = [
   './',

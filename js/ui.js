@@ -161,6 +161,7 @@
           <div class="location-card-actions">
             <a class="btn btn-secondary btn-sm" href="${detailHref}">${t('card.viewDetails')}</a>
             <a class="btn btn-primary btn-sm" href="${navHref}">↗ ${t('card.navigate')}</a>
+            <button type="button" class="icon-btn" data-share-open="${loc.id}" aria-label="${t('details.shareLocation')}" title="${t('details.shareLocation')}" style="min-width:40px;min-height:38px;padding:6px 10px;flex:0 0 auto;">⤴</button>
           </div>
         </div>
       </article>
@@ -178,6 +179,14 @@
         btn.setAttribute('aria-pressed', String(added));
         btn.setAttribute('aria-label', RUSL.i18n.t(added ? 'card.removeFav' : 'card.saveFav'));
         btn.textContent = added ? '★' : '☆';
+      });
+    });
+
+    container.querySelectorAll('[data-share-open]').forEach((btn) => {
+      btn.addEventListener('click', (e) => {
+        e.preventDefault();
+        const id = btn.getAttribute('data-share-open');
+        if (RUSL.share) RUSL.share.open(id);
       });
     });
   }

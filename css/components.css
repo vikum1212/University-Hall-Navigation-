@@ -570,12 +570,14 @@
 
 .modal-dialog {
   width: 100%;
-  max-width: 600px;
+  max-width: 720px;
   background: var(--bg-surface);
   border: 1px solid var(--border-subtle);
   border-radius: var(--radius-lg);
   box-shadow: var(--shadow-lg);
   overflow: hidden;
+  max-height: 92vh;
+  overflow-y: auto;
 }
 
 .modal-header {
@@ -593,86 +595,161 @@
   gap: 16px;
 }
 
-/* Horizontal Share Card: Details on LEFT, 160x120 image on TOP-RIGHT (FR-055) */
+/* 50/50 Split Horizontal Share Card:
+   Left half (50%) = RUSL brand, location details & clickable site URL
+   Right half (50%) = Full-height location image */
 .share-preview-card {
-  display: flex;
-  flex-direction: row;
-  align-items: flex-start;
-  justify-content: space-between;
-  gap: 16px;
-  padding: 16px;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  min-height: 300px;
   border-radius: var(--radius-md);
   border: 1px solid var(--border-strong);
-  background: var(--bg-surface-alt);
+  border-top: 4px solid var(--rusl-maroon);
+  background: var(--bg-surface);
+  overflow: hidden;
+  box-shadow: var(--shadow-md);
 }
 
 .share-preview-details {
-  flex: 1;
+  padding: 18px 20px;
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 6px;
-}
-
-.share-preview-title {
-  margin: 0;
-  font-size: 1.06rem;
-  font-weight: 700;
-  color: var(--text-primary);
-}
-
-.share-preview-meta {
-  font-size: 0.85rem;
-  color: var(--text-secondary);
-}
-
-.share-preview-campus {
-  font-size: 0.82rem;
-  font-weight: 600;
-  color: var(--rusl-maroon);
-}
-
-.share-preview-link {
-  display: inline-block;
-  margin-top: 4px;
-  font-size: 0.82rem;
-  word-break: break-all;
-  color: var(--rusl-maroon);
-  text-decoration: underline;
-  font-weight: 600;
-}
-
-.share-preview-thumb {
-  width: 160px;
-  height: 120px;
-  flex-shrink: 0;
-  border-radius: var(--radius-sm);
-  overflow: hidden;
-  border: 1px solid var(--border-subtle);
+  gap: 8px;
   background: var(--bg-surface);
 }
 
-.share-preview-thumb img {
+.share-preview-brand {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding-bottom: 8px;
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.share-preview-brand img {
+  width: 24px;
+  height: 30px;
+  object-fit: contain;
+  flex-shrink: 0;
+}
+
+.share-preview-campus {
+  font-size: 0.76rem;
+  font-weight: 800;
+  color: var(--rusl-maroon);
+  line-height: 1.25;
+}
+
+.share-preview-title {
+  margin: 2px 0 0;
+  font-size: 1.12rem;
+  font-weight: 800;
+  line-height: 1.25;
+  color: var(--text-primary);
+}
+
+.share-preview-faculty {
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--rusl-maroon);
+}
+
+.share-preview-meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+
+.share-preview-info {
+  font-size: 0.8rem;
+  color: var(--text-secondary);
+  line-height: 1.4;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.share-preview-site-box {
+  margin-top: auto;
+  padding: 8px 10px;
+  border-radius: var(--radius-sm);
+  background: var(--bg-surface-alt);
+  border: 1px solid var(--border-subtle);
+}
+
+.share-preview-site-label {
+  font-size: 0.72rem;
+  font-weight: 700;
+  text-transform: uppercase;
+  letter-spacing: 0.04em;
+  color: var(--text-muted);
+}
+
+.share-preview-link {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.78rem;
+  word-break: break-all;
+  color: var(--rusl-maroon);
+  text-decoration: underline;
+  font-weight: 700;
+}
+
+.share-preview-media {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-height: 260px;
+  background: var(--bg-surface-alt);
+  border-left: 1px solid var(--border-subtle);
+  overflow: hidden;
+}
+
+.share-preview-media img {
   width: 100%;
   height: 100%;
   object-fit: cover;
+  display: block;
+}
+
+.share-preview-media-badge {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: #800000;
+  color: #FFFDF7;
+  border: 1.5px solid #F8C810;
+  padding: 4px 10px;
+  border-radius: var(--radius-pill);
+  font-size: 0.76rem;
+  font-weight: 800;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.3);
 }
 
 .share-actions {
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(175px, 1fr));
   gap: 10px;
 }
 
-.share-actions .btn {
-  flex: 1;
-  min-width: 180px;
-}
+@media (max-width: 600px) {
+  .share-preview-card {
+    grid-template-columns: 1fr 1fr;
+    min-height: 240px;
+  }
 
-@media (max-width: 520px) {
-  .share-preview-thumb {
-    width: 124px;
-    height: 94px;
+  .share-preview-details {
+    padding: 12px;
+    gap: 5px;
+  }
+
+  .share-preview-title {
+    font-size: 0.94rem;
+  }
+
+  .share-preview-media {
+    min-height: 220px;
   }
 }
 
